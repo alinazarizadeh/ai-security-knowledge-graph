@@ -1,0 +1,2875 @@
+[
+ {
+  "n": 1,
+  "raw": "Sonia Akter, Kasem Khalil, and Magdy Bayoumi. 2023. A survey on hardware security: Current trends and challenges. IEEE Access 11 (2023), 77543–77565.",
+  "year": 2023,
+  "authors": "Sonia Akter, Kasem Khalil, and Magdy Bayoumi",
+  "first_author": "Sonia",
+  "title": "A survey on hardware security: Current trends and challenges",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "system",
+   "survey"
+  ]
+ },
+ {
+  "n": 2,
+  "raw": "Anthropic. 2023. Anthropic’s Responsible Scaling Policy. Retrieved September 19, 2023 from https://www.anthropic. com/news/anthropics-responsible-scaling-policy",
+  "year": 2023,
+  "authors": "Anthropic",
+  "first_author": "Anthropic",
+  "title": "Anthropic’s Responsible Scaling Policy",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 3,
+  "raw": "Anthropic. 2026. Detecting and Preventing Distillation Attacks. Retrieved from https://www.anthropic.com/news/ detecting-and-preventing-distillation-attacks",
+  "year": 2026,
+  "authors": "Anthropic",
+  "first_author": "Anthropic",
+  "title": "Detecting and Preventing Distillation Attacks",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "defense"
+  ]
+ },
+ {
+  "n": 4,
+  "raw": "Ricardo Baeza-Yates. 2018. Bias on the web. Communications of the ACM 61, 6 (2018), 54–61.",
+  "year": 2018,
+  "authors": "Ricardo Baeza-Yates",
+  "first_author": "Ricardo",
+  "title": "Bias on the web",
+  "arxiv": null,
+  "doi": null,
+  "venue": "ACM",
+  "cats": [
+   "bias"
+  ]
+ },
+ {
+  "n": 5,
+  "raw": "Eugene Bagdasarian, Ren Yi, Sahra Ghalebikesabi, Peter Kairouz, Marco Gruteser, Sewoong Oh, Borja Balle, and Daniel Ramage. 2024. AirGapAgent: Protecting privacy-conscious conversational agents. arXiv:2405.05175. Retrieved from https://arxiv.org/abs/2405.05175",
+  "year": 2024,
+  "authors": "Eugene Bagdasarian, Ren Yi, Sahra Ghalebikesabi, Peter Kairouz, Marco Gruteser, Sewoong Oh, Borja Balle, and Daniel Ramage",
+  "first_author": "Eugene",
+  "title": "AirGapAgent: Protecting privacy-conscious conversational agents",
+  "arxiv": "2405.05175",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "privacy",
+   "agent"
+  ]
+ },
+ {
+  "n": 6,
+  "raw": "Anton Bakhtin, Noam Brown, Emily Dinan, et al. 2022. Human-level play in the game of diplomacy by combining language models with strategic reasoning. Science 378, 6624 (2022), 1067–1074.",
+  "year": 2022,
+  "authors": "Anton Bakhtin, Noam Brown, Emily Dinan, et al",
+  "first_author": "Anton",
+  "title": "Human-level play in the game of diplomacy by combining language models with strategic reasoning",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 7,
+  "raw": "Yoshua Bengio, Michael Cohen, Damiano Fornasiere, Joumana Ghosn, Pietro Greiner, Matt MacDermott, Sören Min- dermann, Adam Oberman, Jesse Richardson, Oliver Richardson, et al. 2025. Superintelligent agents pose catastrophic risks: Can scientist AI offer a safer path? arXiv:2502.15657. Retrieved from https://arxiv.org/abs/2502.15657",
+  "year": 2025,
+  "authors": "Yoshua Bengio, Michael Cohen, Damiano Fornasiere, Joumana Ghosn, Pietro Greiner, Matt MacDermott, Sören Min- dermann, Adam Oberman, Jesse Richardson, Oliver Ric",
+  "first_author": "Yoshua",
+  "title": "Superintelligent agents pose catastrophic risks: Can scientist AI offer a safer path? arXiv:2502.15657",
+  "arxiv": "2502.15657",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent"
+  ]
+ },
+ {
+  "n": 8,
+  "raw": "Kevin Black, Noah Brown, Danny Driess, et al. 2024. 𝜋0: A vision-language-action flow model for general robot control. arXiv:2410.24164. Retrieved from https://arxiv.org/abs/2410.24164",
+  "year": 2024,
+  "authors": "Kevin Black, Noah Brown, Danny Driess, et al",
+  "first_author": "Kevin",
+  "title": "𝜋0: A vision-language-action flow model for general robot control",
+  "arxiv": "2410.24164",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 9,
+  "raw": "Rishi Bommasani, Tatsunori Hashimoto, Daniel E. Ho, Marietje Schaake, and Percy Liang. 2023. Towards Compromise: A Concrete Two-tier Proposal for Foundation Models in the EU AI Act. Retrieved August 9, 2026 from https: //crfm.stanford.edu/2023/12/01/ai-act-compromise.html",
+  "year": 2023,
+  "authors": "Rishi Bommasani, Tatsunori Hashimoto, Daniel E. Ho, Marietje Schaake, and Percy Liang",
+  "first_author": "Rishi",
+  "title": "Towards Compromise: A Concrete Two-tier Proposal for Foundation Models in the EU AI Act",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation",
+   "llm"
+  ]
+ },
+ {
+  "n": 10,
+  "raw": "Rishi Bommasani, Kevin Klyman, Daniel Zhang, and Percy Liang. 2023. Do Foundation Model Providers Comply with the Draft EU AI Act? Retrieved August 9, 2026 from https://crfm.stanford.edu/2023/06/15/eu-ai-act.html",
+  "year": 2023,
+  "authors": "Rishi Bommasani, Kevin Klyman, Daniel Zhang, and Percy Liang",
+  "first_author": "Rishi",
+  "title": "",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation",
+   "llm"
+  ]
+ },
+ {
+  "n": 11,
+  "raw": "Angana Borah, Rada Mihalcea, and Verónica Pérez-Rosas. 2025. Persuasion at play: Understanding misinformation dynamics in demographic-aware human-LLM interactions. arXiv:2503.02038. Retrieved from https://arxiv.org/abs/ 2503.02038",
+  "year": 2025,
+  "authors": "Angana Borah, Rada Mihalcea, and Verónica Pérez-Rosas",
+  "first_author": "Angana",
+  "title": "Persuasion at play: Understanding misinformation dynamics in demographic-aware human-LLM interactions",
+  "arxiv": "2503.02038",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "hallucination",
+   "llm"
+  ]
+ },
+ {
+  "n": 12,
+  "raw": "Boston Dynamics. 2026. Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry. Retrieved August 9, 2026 from https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+  "year": 2026,
+  "authors": "Boston Dynamics",
+  "first_author": "Boston",
+  "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 13,
+  "raw": "Luis Burbano, Diego Ortiz, Qi Sun, Siwei Yang, Haoqin Tu, Cihang Xie, Yinzhi Cao, and Alvaro A. Cardenas. 2025. CHAI: Command hijacking against embodied AI. arXiv:2510.00181. Retrieved from https://arxiv.org/abs/2510.00181",
+  "year": 2025,
+  "authors": "Luis Burbano, Diego Ortiz, Qi Sun, Siwei Yang, Haoqin Tu, Cihang Xie, Yinzhi Cao, and Alvaro A. Cardenas",
+  "first_author": "Luis",
+  "title": "CHAI: Command hijacking against embodied AI",
+  "arxiv": "2510.00181",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 14,
+  "raw": "KunbeiCai,MdHafizulIslamChowdhuryy,ZhenkaiZhang,andFanYao.2024.DeepVenom:PersistentDNNbackdoors exploiting transient weight perturbations in memories. In Proceedings of the 2024 IEEE Symposium on Security and Privacy. IEEE, 2067–2085.",
+  "year": 2024,
+  "authors": "KunbeiCai,MdHafizulIslamChowdhuryy,ZhenkaiZhang,andFanYao",
+  "first_author": "KunbeiCai",
+  "title": "DeepVenom:PersistentDNNbackdoors exploiting transient weight perturbations in memories",
+  "arxiv": null,
+  "doi": null,
+  "venue": "IEEE S&P",
+  "cats": [
+   "poisoning",
+   "privacy"
+  ]
+ },
+ {
+  "n": 15,
+  "raw": "Nicholas Carlini, Jamie Hayes, Milad Nasr, Matthew Jagielski, Vikash Sehwag, Florian Tramer, Borja Balle, Daphne Ippolito, and Eric Wallace. 2023. Extracting training data from diffusion models. In Proceedings of the 32nd USENIX Security Symposium. 5253–5270.",
+  "year": 2023,
+  "authors": "Nicholas Carlini, Jamie Hayes, Milad Nasr, Matthew Jagielski, Vikash Sehwag, Florian Tramer, Borja Balle, Daphne Ippolito, and Eric Wallace",
+  "first_author": "Nicholas",
+  "title": "Extracting training data from diffusion models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "USENIX Security",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 16,
+  "raw": "Nicholas Carlini, Milad Nasr, Christopher A. Choquette-Choo, Matthew Jagielski, Irena Gao, Anas Awadalla, Pang Wei Koh, Daphne Ippolito, Katherine Lee, Florian Tramèr, et al. 2023. Are aligned neural networks adversarially aligned? Advances in Neural Information Processing Systems 36 (2023), 61478–61500.",
+  "year": 2023,
+  "authors": "Nicholas Carlini, Milad Nasr, Christopher A. Choquette-Choo, Matthew Jagielski, Irena Gao, Anas Awadalla, Pang Wei Koh, Daphne Ippolito, Katherine Lee, Florian ",
+  "first_author": "Nicholas",
+  "title": "Are aligned neural networks adversarially aligned? Advances in Neural Information Processing Systems 36 (2023), 61478–61500",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "adv"
+  ]
+ },
+ {
+  "n": 17,
+  "raw": "Nicholas Carlini, Daniel Paleka, Krishnamurthy Dj Dvijotham, Thomas Steinke, Jonathan Hayase, A. Feder Cooper, Katherine Lee, Matthew Jagielski, Milad Nasr, Arthur Conmy, et al. 2024. Stealing part of a production language model. arXiv:2403.06634. Retrieved from https://arxiv.org/abs/2403.06634",
+  "year": 2024,
+  "authors": "Nicholas Carlini, Daniel Paleka, Krishnamurthy Dj Dvijotham, Thomas Steinke, Jonathan Hayase, A. Feder Cooper, Katherine Lee, Matthew Jagielski, Milad Nasr, Art",
+  "first_author": "Nicholas",
+  "title": "Stealing part of a production language model",
+  "arxiv": "2403.06634",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "extract"
+  ]
+ },
+ {
+  "n": 18,
+  "raw": "Micah Carroll, Alan Chan, Henry Ashton, and David Krueger. 2023. Characterizing manipulation from AI systems. arXiv:2303.09387. Retrieved from https://arxiv.org/abs/2303.09387",
+  "year": 2023,
+  "authors": "Micah Carroll, Alan Chan, Henry Ashton, and David Krueger",
+  "first_author": "Micah",
+  "title": "Characterizing manipulation from AI systems",
+  "arxiv": "2303.09387",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 19,
+  "raw": "Baodong Chen, Wei Wang, Pascal Sikorski, and Ting Zhu. 2024. Adversary is on the road: Attacks on visual SLAM using unnoticeable adversarial patch. In Proceedings of the USENIX Security Symposium.",
+  "year": 2024,
+  "authors": "Baodong Chen, Wei Wang, Pascal Sikorski, and Ting Zhu",
+  "first_author": "Baodong",
+  "title": "Adversary is on the road: Attacks on visual SLAM using unnoticeable adversarial patch",
+  "arxiv": null,
+  "doi": null,
+  "venue": "USENIX Security",
+  "cats": [
+   "adv"
+  ]
+ },
+ {
+  "n": 20,
+  "raw": "Sizhe Chen, Julien Piet, Chawin Sitawarin, and David Wagner. 2024. StruQ: Defending against prompt injection with structured queries. arXiv:2402.06363. Retrieved from https://arxiv.org/abs/2402.06363",
+  "year": 2024,
+  "authors": "Sizhe Chen, Julien Piet, Chawin Sitawarin, and David Wagner",
+  "first_author": "Sizhe",
+  "title": "StruQ: Defending against prompt injection with structured queries",
+  "arxiv": "2402.06363",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "injection"
+  ]
+ },
+ {
+  "n": 21,
+  "raw": "YunChen,AliHajiabadi,LingfengPei,andTrevorE.Carlson.2024.PREFETCHX:Cross-corecache-agnosticprefetcher- based side-channel attacks. In Proceedings of the 2024 IEEE International Symposium on High-Performance Computer Architecture. IEEE, 395–408.",
+  "year": 2024,
+  "authors": "YunChen,AliHajiabadi,LingfengPei,andTrevorE.Carlson",
+  "first_author": "YunChen",
+  "title": "PREFETCHX:Cross-corecache-agnosticprefetcher- based side-channel attacks",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "system"
+  ]
+ },
+ {
+  "n": 22,
+  "raw": "Zhaorun Chen, Zhen Xiang, Chaowei Xiao, Dawn Song, and Bo Li. 2024. AgentPoison: Red-teaming LLM agents via poisoning memory or knowledge bases. In Proceedings of the 38th Annual Conference on Neural Information Processing Systems.",
+  "year": 2024,
+  "authors": "Zhaorun Chen, Zhen Xiang, Chaowei Xiao, Dawn Song, and Bo Li",
+  "first_author": "Zhaorun",
+  "title": "AgentPoison: Red-teaming LLM agents via poisoning memory or knowledge bases",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "jailbreak",
+   "poisoning",
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 23,
+  "raw": "Xu Cheng, Zhefan Rao, Yilan Chen, and Quanshi Zhang. 2020. Explaining knowledge distillation by quantifying the knowledge. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 12925–12935.",
+  "year": 2020,
+  "authors": "Xu Cheng, Zhefan Rao, Yilan Chen, and Quanshi Zhang",
+  "first_author": "Xu",
+  "title": "Explaining knowledge distillation by quantifying the knowledge",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 24,
+  "raw": "Yixin Cheng, Markos Georgopoulos, Volkan Cevher, and Grigorios G. Chrysos. 2024. Leveraging the context through multi-round interactions for jailbreaking attacks. arXiv:2402.09177. Retrieved from https://arxiv.org/abs/2402.09177",
+  "year": 2024,
+  "authors": "Yixin Cheng, Markos Georgopoulos, Volkan Cevher, and Grigorios G. Chrysos",
+  "first_author": "Yixin",
+  "title": "Leveraging the context through multi-round interactions for jailbreaking attacks",
+  "arxiv": "2402.09177",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "jailbreak"
+  ]
+ },
+ {
+  "n": 25,
+  "raw": "Stav Cohen, Ron Bitton, and Ben Nassi. 2024. Here comes the AI worm: Unleashing zero-click worms that target genai-powered applications. arXiv:2403.02817. Retrieved from https://arxiv.org/abs/2403.02817",
+  "year": 2024,
+  "authors": "Stav Cohen, Ron Bitton, and Ben Nassi",
+  "first_author": "Stav",
+  "title": "Here comes the AI worm: Unleashing zero-click worms that target genai-powered applications",
+  "arxiv": "2403.02817",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 26,
+  "raw": "Concordia AI. 2023. State of AI Safety in China. Retrieved August 9, 2026 from https://concordia-ai.com/wp-content/ uploads/2023/10/State-of-AI-Safety-in-China.pdf",
+  "year": 2023,
+  "authors": "Concordia AI",
+  "first_author": "Concordia",
+  "title": "State of AI Safety in China",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 27,
+  "raw": "Tianyu Cui, Yanling Wang, Chuanpu Fu, Yong Xiao, Sijia Li, Xinhao Deng, Yunpeng Liu, Qinglin Zhang, Ziyi Qiu, Peiyang Li, et al. 2024. Risk taxonomy, mitigation, and assessment benchmarks of large language model systems. arXiv:2401.05778. Retrieved from https://arxiv.org/abs/2401.05778",
+  "year": 2024,
+  "authors": "Tianyu Cui, Yanling Wang, Chuanpu Fu, Yong Xiao, Sijia Li, Xinhao Deng, Yunpeng Liu, Qinglin Zhang, Ziyi Qiu, Peiyang Li, et al",
+  "first_author": "Tianyu",
+  "title": "Risk taxonomy, mitigation, and assessment benchmarks of large language model systems",
+  "arxiv": "2401.05778",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "eval",
+   "defense",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 28,
+  "raw": "Cyberspace Administration of China et al. 2022. Provisions on the Administration of Deep Synthesis Internet Information Services. Retrieved from https://www.chinalawtranslate.com/en/deep-synthesis/",
+  "year": 2022,
+  "authors": "Cyberspace Administration of China et al",
+  "first_author": "Cyberspace",
+  "title": "Provisions on the Administration of Deep Synthesis Internet Information Services",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 29,
+  "raw": "Cyberspace Administration of China et al. 2022. Provisions on the Management of Algorithmic Recommendations in Internet Information Services. Retrieved from https://www.chinalawtranslate.com/en/algorithms/",
+  "year": 2022,
+  "authors": "Cyberspace Administration of China et al",
+  "first_author": "Cyberspace",
+  "title": "Provisions on the Management of Algorithmic Recommendations in Internet Information Services",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 30,
+  "raw": "Cyberspace Administration of China et al. 2023. Interim Measures for the Management of Generative Artificial Intelligence Services. Retrieved from https://www.chinalawtranslate.com/en/generative-ai-interim/",
+  "year": 2023,
+  "authors": "Cyberspace Administration of China et al",
+  "first_author": "Cyberspace",
+  "title": "Interim Measures for the Management of Generative Artificial Intelligence Services",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 31,
+  "raw": "David Danks and Alex John London. 2017. Algorithmic bias in autonomous systems. In Proceedings of the 26th International Joint Conference on Artificial Intelligence. 4691–4697. DOI:https://doi.org/10.24963/ijcai.2017/654",
+  "year": 2017,
+  "authors": "David Danks and Alex John London",
+  "first_author": "David",
+  "title": "Algorithmic bias in autonomous systems",
+  "arxiv": null,
+  "doi": "10.24963/ijcai.2017/654",
+  "venue": "دیگر",
+  "cats": [
+   "bias",
+   "agent"
+  ]
+ },
+ {
+  "n": 32,
+  "raw": "Badhan Chandra Das, M. Hadi Amini, and Yanzhao Wu. 2025. Security and privacy challenges of large language models: A survey. Computing Surveys 57, 6 (2025), 1–39.",
+  "year": 2025,
+  "authors": "Badhan Chandra Das, M. Hadi Amini, and Yanzhao Wu",
+  "first_author": "Badhan",
+  "title": "Security and privacy challenges of large language models: A survey",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "privacy",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 33,
+  "raw": "DeepSeek. 2025. DeepSeek Terms of Use. Retrieved August 9, 2026 from https://cdn.deepseek.com/policies/en- US/deepseek-terms-of-use.html",
+  "year": 2025,
+  "authors": "DeepSeek",
+  "first_author": "DeepSeek",
+  "title": "DeepSeek Terms of Use",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 34,
+  "raw": "Gelei Deng, Yi Liu, Yuekang Li, Kailong Wang, Ying Zhang, Zefeng Li, Haoyu Wang, Tianwei Zhang, and Yang Liu. 2024. MASTERKEY: Automated jailbreaking of large language model chatbots. In Proceedings of the ISOC NDSS.",
+  "year": 2024,
+  "authors": "Gelei Deng, Yi Liu, Yuekang Li, Kailong Wang, Ying Zhang, Zefeng Li, Haoyu Wang, Tianwei Zhang, and Yang Liu",
+  "first_author": "Gelei",
+  "title": "MASTERKEY: Automated jailbreaking of large language model chatbots",
+  "arxiv": null,
+  "doi": null,
+  "venue": "NDSS",
+  "cats": [
+   "jailbreak",
+   "llm"
+  ]
+ },
+ {
+  "n": 35,
+  "raw": "Yue Deng, Wenxuan Zhang, Sinno Jialin Pan, and Lidong Bing. 2023. Multilingual jailbreak challenges in large language models. arXiv:2310.06474. Retrieved from https://arxiv.org/abs/2310.06474",
+  "year": 2023,
+  "authors": "Yue Deng, Wenxuan Zhang, Sinno Jialin Pan, and Lidong Bing",
+  "first_author": "Yue",
+  "title": "Multilingual jailbreak challenges in large language models",
+  "arxiv": "2310.06474",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "jailbreak",
+   "llm"
+  ]
+ },
+ {
+  "n": 36,
+  "raw": "Zehang Deng, Yongjian Guo, Changzhou Han, Wanlun Ma, Junwu Xiong, Sheng Wen, and Yang Xiang. 2025. AI agents under threat: A survey of key security challenges and future pathways. Computing Surveys 57, 7 (2025), 1–36.",
+  "year": 2025,
+  "authors": "Zehang Deng, Yongjian Guo, Changzhou Han, Wanlun Ma, Junwu Xiong, Sheng Wen, and Yang Xiang",
+  "first_author": "Zehang",
+  "title": "AI agents under threat: A survey of key security challenges and future pathways",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "agent",
+   "survey"
+  ]
+ },
+ {
+  "n": 37,
+  "raw": "Moreno D’Incà, Elia Peruzzo, Massimiliano Mancini, Dejia Xu, Vidit Goel, Xingqian Xu, Zhangyang Wang, Humphrey Shi, and Nicu Sebe. 2024. OpenBias: Open-set bias detection in text-to-image generative models. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 12225–12235.",
+  "year": 2024,
+  "authors": "Moreno D’Incà, Elia Peruzzo, Massimiliano Mancini, Dejia Xu, Vidit Goel, Xingqian Xu, Zhangyang Wang, Humphrey Shi, and Nicu Sebe",
+  "first_author": "Moreno",
+  "title": "OpenBias: Open-set bias detection in text-to-image generative models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "bias",
+   "defense"
+  ]
+ },
+ {
+  "n": 38,
+  "raw": "Tian Dong, Minhui Xue, Guoxing Chen, Rayne Holland, Yan Meng, Shaofeng Li, Zhen Liu, and Haojin Zhu. 2023. The philosopher’s stone: Trojaning plugins of large language models. arXiv:2312.00374. Retrieved from https://arxiv.org/ abs/2312.00374",
+  "year": 2023,
+  "authors": "Tian Dong, Minhui Xue, Guoxing Chen, Rayne Holland, Yan Meng, Shaofeng Li, Zhen Liu, and Haojin Zhu",
+  "first_author": "Tian",
+  "title": "The philosopher’s stone: Trojaning plugins of large language models",
+  "arxiv": "2312.00374",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "llm"
+  ]
+ },
+ {
+  "n": 39,
+  "raw": "Anca Dragan, Helen King, and Allan Dafoe. 2024. Introducing the Frontier Safety Framework. Retrieved August 9, 2026 from https://deepmind.google/blog/introducing-the-frontier-safety-framework/",
+  "year": 2024,
+  "authors": "Anca Dragan, Helen King, and Allan Dafoe",
+  "first_author": "Anca",
+  "title": "Introducing the Frontier Safety Framework",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 40,
+  "raw": "Jan Dubiński, Antoni Kowalczuk, Stanisław Pawlak, Przemyslaw Rokita, Tomasz Trzciński, and Paweł Morawiecki. 2024. Towards more realistic membership inference attacks on large diffusion models. In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision. 4860–4869.",
+  "year": 2024,
+  "authors": "Jan Dubiński, Antoni Kowalczuk, Stanisław Pawlak, Przemyslaw Rokita, Tomasz Trzciński, and Paweł Morawiecki",
+  "first_author": "Jan",
+  "title": "Towards more realistic membership inference attacks on large diffusion models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "privacy",
+   "regulation"
+  ]
+ },
+ {
+  "n": 41,
+  "raw": "Connor Dunlop. 2023. An EU AI Act that works for people and society. Retrieved August 9, 2026 from https: //www.adalovelaceinstitute.org/policy-briefing/eu-ai-act-trilogues/",
+  "year": 2023,
+  "authors": "Connor Dunlop",
+  "first_author": "Connor",
+  "title": "An EU AI Act that works for people and society",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 42,
+  "raw": "Joseph Enguehard. 2023. Sequential Integrated Gradients: A simple but effective method for explaining language models. arXiv:2305.15853. Retrieved from https://arxiv.org/abs/2305.15853",
+  "year": 2023,
+  "authors": "Joseph Enguehard",
+  "first_author": "Joseph",
+  "title": "Sequential Integrated Gradients: A simple but effective method for explaining language models",
+  "arxiv": "2305.15853",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 43,
+  "raw": "European Parliament and Council of the European Union. 2016. Regulation (EU) 2016/679 of the European Parliament and of the Council. Retrieved August 9, 2026 from https://data.europa.eu/eli/reg/2016/679/oj",
+  "year": 2016,
+  "authors": "European Parliament and Council of the European Union",
+  "first_author": "European",
+  "title": "Regulation (EU) 2016/679 of the European Parliament and of the Council",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 44,
+  "raw": "European Parliament and Council of the European Union. 2024. Artificial Intelligence Act. Regulation (EU) 2024/1689. Retrieved August 9, 2026 from https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+  "year": 2024,
+  "authors": "European Parliament and Council of the European Union",
+  "first_author": "European",
+  "title": "Artificial Intelligence Act. Regulation (EU) 2024/1689",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 45,
+  "raw": "Executive Office of the President. 2023. Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence. Retrieved August 9, 2026 from https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and- trustworthy-development-and-use-of-artificial-intelligence",
+  "year": 2023,
+  "authors": "Executive Office of the President",
+  "first_author": "Executive",
+  "title": "Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "bias",
+   "defense"
+  ]
+ },
+ {
+  "n": 46,
+  "raw": "Executive Office of the President. 2025. Ensuring a National Policy Framework for Artificial Intelligence. Executive Order 14365, 90 Fed. Reg. 58499. Retrieved August 9, 2026 from https://www.federalregister.gov/documents/2025/12/ 16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence",
+  "year": 2025,
+  "authors": "Executive Office of the President",
+  "first_author": "Executive",
+  "title": "Ensuring a National Policy Framework for Artificial Intelligence. Executive Order 14365, 90 Fed. Reg. 58499",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 47,
+  "raw": "Executive Office of the President. 2025. Initial Rescissions of Harmful Executive Orders and Actions. Executive Order 14148,90Fed.Reg.8237.RetrievedJanuary28,2025fromhttps://www.federalregister.gov/documents/2025/01/28/2025- 01901/initial-rescissions-of-harmful-executive-orders-and-actions",
+  "year": 2025,
+  "authors": "Executive Office of the President",
+  "first_author": "Executive",
+  "title": "Initial Rescissions of Harmful Executive Orders and Actions. Executive Order 14148,90Fed.Reg.8237",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 48,
+  "raw": "Executive Office of the President. 2025. Removing Barriers to American Leadership in Artificial Intelligence. Executive Order 14179, 90 Fed. Reg. 8741. Retrieved January 31, 2025 from https://www.federalregister.gov/documents/2025/01/ 31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence",
+  "year": 2025,
+  "authors": "Executive Office of the President",
+  "first_author": "Executive",
+  "title": "Removing Barriers to American Leadership in Artificial Intelligence. Executive Order 14179, 90 Fed. Reg. 8741",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 49,
+  "raw": "Junfeng Fang, Zijun Yao, Ruipeng Wang, Haokai Ma, Xiang Wang, and Tat-Seng Chua. 2025. We should identify and mitigate third-party safety risks in mcp-powered agent systems. arXiv:2506.13666. Retrieved from https://arxiv.org/ abs/2506.13666",
+  "year": 2025,
+  "authors": "Junfeng Fang, Zijun Yao, Ruipeng Wang, Haokai Ma, Xiang Wang, and Tat-Seng Chua",
+  "first_author": "Junfeng",
+  "title": "We should identify and mitigate third-party safety risks in mcp-powered agent systems",
+  "arxiv": "2506.13666",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "defense"
+  ]
+ },
+ {
+  "n": 50,
+  "raw": "Shangbin Feng, Chan Young Park, Yuhan Liu, and Yulia Tsvetkov. 2023. From pretraining data to language models to downstream tasks: Tracking the trails of political biases leading to unfair NLP models. arXiv:2305.08283. Retrieved from https://arxiv.org/abs/2305.08283",
+  "year": 2023,
+  "authors": "Shangbin Feng, Chan Young Park, Yuhan Liu, and Yulia Tsvetkov",
+  "first_author": "Shangbin",
+  "title": "From pretraining data to language models to downstream tasks: Tracking the trails of political biases leading to unfair NLP models",
+  "arxiv": "2305.08283",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "bias"
+  ]
+ },
+ {
+  "n": 51,
+  "raw": "Figure. 2025. F.02 Contributed to the Production of 30,000 Cars at BMW. Retrieved August 9, 2026 from https: //www.figure.ai/news/production-at-bmw",
+  "year": 2025,
+  "authors": "Figure",
+  "first_author": "Figure",
+  "title": "F.02 Contributed to the Production of 30,000 Cars at BMW",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 52,
+  "raw": "Kai Fronsdal and David Lindner. 2024. MISR: Measuring instrumental self-reasoning in frontier models. arXiv:2412.03904. Retrieved from https://arxiv.org/abs/2412.03904",
+  "year": 2024,
+  "authors": "Kai Fronsdal and David Lindner",
+  "first_author": "Kai",
+  "title": "MISR: Measuring instrumental self-reasoning in frontier models",
+  "arxiv": "2412.03904",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 53,
+  "raw": "Kazuaki Furumai, Roberto Legaspi, Julio Vizcarra, Yudai Yamazaki, Yasutaka Nishimura, Sina J. Semnani, Kazushi Ikeda, Weiyan Shi, and Monica S. Lam. 2024. Zero-shot persuasive chatbots with LLM-generated strategies and information retrieval. arXiv:2407.03585. Retrieved from https://arxiv.org/abs/2407.03585",
+  "year": 2024,
+  "authors": "Kazuaki Furumai, Roberto Legaspi, Julio Vizcarra, Yudai Yamazaki, Yasutaka Nishimura, Sina J. Semnani, Kazushi Ikeda, Weiyan Shi, and Monica S. Lam",
+  "first_author": "Kazuaki",
+  "title": "Zero-shot persuasive chatbots with LLM-generated strategies and information retrieval",
+  "arxiv": "2407.03585",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 54,
+  "raw": "Future of Life Institute. 2017. Asilomar AI Principles. Retrieved August 9, 2026 from https://futureoflife.org/open- letter/ai-principles/",
+  "year": 2017,
+  "authors": "Future of Life Institute",
+  "first_author": "Future",
+  "title": "Asilomar AI Principles",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 55,
+  "raw": "Yuyou Gan, Yong Yang, Zhe Ma, Ping He, Rui Zeng, Yiming Wang, Qingming Li, Chunyi Zhou, Songze Li, Ting Wang, etal.2024.Navigatingtherisks:Asurveyofsecurity,privacy,andethicsthreatsinLLM-basedagents.arXiv:2411.09523. Retrieved from https://arxiv.org/abs/2411.09523",
+  "year": 2024,
+  "authors": "Yuyou Gan, Yong Yang, Zhe Ma, Ping He, Rui Zeng, Yiming Wang, Qingming Li, Chunyi Zhou, Songze Li, Ting Wang, etal",
+  "first_author": "Yuyou",
+  "title": "Navigatingtherisks:Asurveyofsecurity,privacy,andethicsthreatsinLLM-basedagents",
+  "arxiv": "2411.09523",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "privacy",
+   "agent",
+   "survey"
+  ]
+ },
+ {
+  "n": 56,
+  "raw": "Chen Gao, Xiaochong Lan, Zhihong Lu, Jinzhu Mao, Jinghua Piao, Huandong Wang, Depeng Jin, and Yong Li. 2023. S3: Social-network simulation system with large language model-empowered agents. arXiv:2307.14984. Retrieved from https://arxiv.org/abs/2307.14984",
+  "year": 2023,
+  "authors": "Chen Gao, Xiaochong Lan, Zhihong Lu, Jinzhu Mao, Jinghua Piao, Huandong Wang, Depeng Jin, and Yong Li",
+  "first_author": "Chen",
+  "title": "S3: Social-network simulation system with large language model-empowered agents",
+  "arxiv": "2307.14984",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 57,
+  "raw": "Jiaxuan Geng, Junfeng Wang, Zhiyang Fang, Yingjie Zhou, Di Wu, and Wenhan Ge. 2024. A survey of strategy-driven evasion methods for PE malware: Transformation, concealment, and attack. Computers and Security 137 (2024), 103595.",
+  "year": 2024,
+  "authors": "Jiaxuan Geng, Junfeng Wang, Zhiyang Fang, Yingjie Zhou, Di Wu, and Wenhan Ge",
+  "first_author": "Jiaxuan",
+  "title": "A survey of strategy-driven evasion methods for PE malware: Transformation, concealment, and attack",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "adv",
+   "survey"
+  ]
+ },
+ {
+  "n": 58,
+  "raw": "Tongcheng Geng, Yubin Qu, and W. Eric Wong. 2026. A white-box prompt injection attack on embodied AI agents driven by large language models. Journal of Systems and Software 235 (2026), 112782. DOI:https://doi.org/10.1016/j.jss. 2026.112782",
+  "year": 2026,
+  "authors": "Tongcheng Geng, Yubin Qu, and W. Eric Wong",
+  "first_author": "Tongcheng",
+  "title": "A white-box prompt injection attack on embodied AI agents driven by large language models",
+  "arxiv": null,
+  "doi": "10.1016/j.jss",
+  "venue": "دیگر",
+  "cats": [
+   "injection",
+   "agent",
+   "embodied",
+   "llm"
+  ]
+ },
+ {
+  "n": 59,
+  "raw": "Josh A. Goldstein, Jason Chao, Shelby Grossman, Alex Stamos, and Michael Tomz. 2023. Can AI Write Persuasive Propaganda? Retrieved August 9, 2026 from https://osf.io/preprints/socarxiv/fp87b",
+  "year": 2023,
+  "authors": "Josh A. Goldstein, Jason Chao, Shelby Grossman, Alex Stamos, and Michael Tomz",
+  "first_author": "Josh",
+  "title": "",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 60,
+  "raw": "Yichen Gong, Delong Ran, Jinyuan Liu, Conglei Wang, Tianshuo Cong, Anyu Wang, Sisi Duan, and Xiaoyun Wang. 2025. FigStep: Jailbreaking large vision-language models via typographic visual prompts. In Proceedings of the AAAI Conference on Artificial Intelligence. 23951–23959.",
+  "year": 2025,
+  "authors": "Yichen Gong, Delong Ran, Jinyuan Liu, Conglei Wang, Tianshuo Cong, Anyu Wang, Sisi Duan, and Xiaoyun Wang",
+  "first_author": "Yichen",
+  "title": "FigStep: Jailbreaking large vision-language models via typographic visual prompts",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "jailbreak"
+  ]
+ },
+ {
+  "n": 61,
+  "raw": "Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten Holz, and Mario Fritz. 2023. Not what you’ve signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection. In Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security. 79–90. DOI:https://doi.org/10.1145/ 3605764.3623985",
+  "year": 2023,
+  "authors": "Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten Holz, and Mario Fritz",
+  "first_author": "Kai",
+  "title": "Not what you’ve signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection",
+  "arxiv": null,
+  "doi": "10.1145/",
+  "venue": "ACM",
+  "cats": [
+   "injection",
+   "llm"
+  ]
+ },
+ {
+  "n": 62,
+  "raw": "Roger Grosse, Juhan Bae, Cem Anil, Nelson Elhage, Alex Tamkin, Amirhossein Tajdini, Benoit Steiner, Dustin Li, Esin Durmus, Ethan Perez, et al. 2023. Studying large language model generalization with influence functions. arXiv:2308.03296. Retrieved from https://arxiv.org/abs/2308.03296",
+  "year": 2023,
+  "authors": "Roger Grosse, Juhan Bae, Cem Anil, Nelson Elhage, Alex Tamkin, Amirhossein Tajdini, Benoit Steiner, Dustin Li, Esin Durmus, Ethan Perez, et al",
+  "first_author": "Roger",
+  "title": "Studying large language model generalization with influence functions",
+  "arxiv": "2308.03296",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 63,
+  "raw": "Xiangming Gu, Xiaosen Zheng, Tianyu Pang, Chao Du, Qian Liu, Ye Wang, Jing Jiang, and Min Lin. 2024. Agent smith: A single image can jailbreak one million multimodal llm agents exponentially fast. arXiv:2402.08567. Retrieved from https://arxiv.org/abs/2402.08567",
+  "year": 2024,
+  "authors": "Xiangming Gu, Xiaosen Zheng, Tianyu Pang, Chao Du, Qian Liu, Ye Wang, Jing Jiang, and Min Lin",
+  "first_author": "Xiangming",
+  "title": "Agent smith: A single image can jailbreak one million multimodal llm agents exponentially fast",
+  "arxiv": "2402.08567",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "jailbreak",
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 64,
+  "raw": "Riccardo Guidotti, Anna Monreale, Salvatore Ruggieri, Franco Turini, Fosca Giannotti, and Dino Pedreschi. 2018. A survey of methods for explaining black box models. ACM Computing Surveys 51, 5 (2018), 1–42.",
+  "year": 2018,
+  "authors": "Riccardo Guidotti, Anna Monreale, Salvatore Ruggieri, Franco Turini, Fosca Giannotti, and Dino Pedreschi",
+  "first_author": "Riccardo",
+  "title": "A survey of methods for explaining black box models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "ACM Comput. Surv.",
+  "cats": [
+   "survey"
+  ]
+ },
+ {
+  "n": 65,
+  "raw": "Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Peiyi Wang, Qihao Zhu, Runxin Xu, Ruoyu Zhang, Shirong Ma, Xiao Bi, et al. 2025. DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning. Nature 645, 8081 (2025), 633–638. DOI:https://doi.org/10.1038/s41586-025-09422-z",
+  "year": 2025,
+  "authors": "Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Peiyi Wang, Qihao Zhu, Runxin Xu, Ruoyu Zhang, Shirong Ma, Xiao Bi, et al",
+  "first_author": "Daya",
+  "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+  "arxiv": null,
+  "doi": "10.1038/s41586-025-09422-z",
+  "venue": "Nature",
+  "cats": [
+   "embodied",
+   "llm"
+  ]
+ },
+ {
+  "n": 66,
+  "raw": "Taicheng Guo, Xiuying Chen, Yaqi Wang, Ruidi Chang, Shichao Pei, Nitesh V. Chawla, Olaf Wiest, and Xiangliang Zhang. 2024. Large language model based multi-agents: A survey of progress and challenges. arXiv:2402.01680. Retrieved from https://arxiv.org/abs/2402.01680",
+  "year": 2024,
+  "authors": "Taicheng Guo, Xiuying Chen, Yaqi Wang, Ruidi Chang, Shichao Pei, Nitesh V. Chawla, Olaf Wiest, and Xiangliang Zhang",
+  "first_author": "Taicheng",
+  "title": "Large language model based multi-agents: A survey of progress and challenges",
+  "arxiv": "2402.01680",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 67,
+  "raw": "Philipp Hacker. 2023. AI Regulation in Europe: From the AI Act to Future Regulatory Challenges. arXiv:2310.04072. Retrieved from https://arxiv.org/abs/2310.04072",
+  "year": 2023,
+  "authors": "Philipp Hacker",
+  "first_author": "Philipp",
+  "title": "AI Regulation in Europe: From the AI Act to Future Regulatory Challenges",
+  "arxiv": "2310.04072",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 68,
+  "raw": "Philipp Hacker, Andreas Engel, and Marco Mauer. 2023. Regulating ChatGPT and other large generative AI models. In Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency. DOI:https://doi.org/10.1145/ 3593013.3594067",
+  "year": 2023,
+  "authors": "Philipp Hacker, Andreas Engel, and Marco Mauer",
+  "first_author": "Philipp",
+  "title": "Regulating ChatGPT and other large generative AI models",
+  "arxiv": null,
+  "doi": "10.1145/",
+  "venue": "ACM",
+  "cats": [
+   "bias",
+   "regulation"
+  ]
+ },
+ {
+  "n": 69,
+  "raw": "Yifeng He, Ethan Wang, Yuyang Rong, Zifei Cheng, and Hao Chen. 2024. Security of ai agents. arXiv:2406.08689. Retrieved from https://arxiv.org/abs/2406.08689",
+  "year": 2024,
+  "authors": "Yifeng He, Ethan Wang, Yuyang Rong, Zifei Cheng, and Hao Chen",
+  "first_author": "Yifeng",
+  "title": "Security of ai agents",
+  "arxiv": "2406.08689",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent"
+  ]
+ },
+ {
+  "n": 70,
+  "raw": "Keegan Hines, Gary Lopez, Matthew Hall, Federico Zarfati, Yonatan Zunger, and Emre Kiciman. 2024. Defending against indirect prompt injection attacks with spotlighting. arXiv:2403.14720. Retrieved from https://arxiv.org/abs/ 2403.14720",
+  "year": 2024,
+  "authors": "Keegan Hines, Gary Lopez, Matthew Hall, Federico Zarfati, Yonatan Zunger, and Emre Kiciman",
+  "first_author": "Keegan",
+  "title": "Defending against indirect prompt injection attacks with spotlighting",
+  "arxiv": "2403.14720",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "injection"
+  ]
+ },
+ {
+  "n": 71,
+  "raw": "Sirui Hong, Mingchen Zhuge, Jonathan Chen, Xiawu Zheng, Yuheng Cheng, Jinlin Wang, Ceyao Zhang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, et al. 2024. MetaGPT: Meta programming for a multi-agent collaborative framework. In Proceedings of the 12th International Conference on Learning Representations.",
+  "year": 2024,
+  "authors": "Sirui Hong, Mingchen Zhuge, Jonathan Chen, Xiawu Zheng, Yuheng Cheng, Jinlin Wang, Ceyao Zhang, Zili Wang, Steven Ka Shing Yau, Zijuan Lin, et al",
+  "first_author": "Sirui",
+  "title": "MetaGPT: Meta programming for a multi-agent collaborative framework",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "agent"
+  ]
+ },
+ {
+  "n": 72,
+  "raw": "Phillip Howard, Avinash Madasu, Tiep Le, Gustavo Lujan Moreno, Anahita Bhiwandiwalla, and Vasudev Lal. 2024. So- cialCounterfactuals: Probing and mitigating intersectional social biases in vision-language models with counterfactual examples. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 11975–11985.",
+  "year": 2024,
+  "authors": "Phillip Howard, Avinash Madasu, Tiep Le, Gustavo Lujan Moreno, Anahita Bhiwandiwalla, and Vasudev Lal",
+  "first_author": "Phillip",
+  "title": "So- cialCounterfactuals: Probing and mitigating intersectional social biases in vision-language models with counterfactual examples",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "bias",
+   "defense"
+  ]
+ },
+ {
+  "n": 73,
+  "raw": "Wei Hu, Chip-Hong Chang, Anirban Sengupta, Swarup Bhunia, Ryan Kastner, and Hai Li. 2021. An overview of hardware security and trust: Threats, countermeasures, and design tools. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 40, 6 (2021), 1010–1038.",
+  "year": 2021,
+  "authors": "Wei Hu, Chip-Hong Chang, Anirban Sengupta, Swarup Bhunia, Ryan Kastner, and Hai Li",
+  "first_author": "Wei",
+  "title": "An overview of hardware security and trust: Threats, countermeasures, and design tools",
+  "arxiv": null,
+  "doi": null,
+  "venue": "IEEE Trans.",
+  "cats": [
+   "system",
+   "survey"
+  ]
+ },
+ {
+  "n": 74,
+  "raw": "Hai Huang, Zhengyu Zhao, Michael Backes, Yun Shen, and Yang Zhang. 2024. Composite backdoor attacks against large language models. In Findings of the Association for Computational Linguistics: NAACL 2024. 1459–1472.",
+  "year": 2024,
+  "authors": "Hai Huang, Zhengyu Zhao, Michael Backes, Yun Shen, and Yang Zhang",
+  "first_author": "Hai",
+  "title": "Composite backdoor attacks against large language models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "poisoning",
+   "llm"
+  ]
+ },
+ {
+  "n": 75,
+  "raw": "Lei Huang, Weijiang Yu, Weitao Ma, Weihong Zhong, Zhangyin Feng, Haotian Wang, Qianglong Chen, Weihua Peng, Xiaocheng Feng, Bing Qin, et al. 2025. A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions. ACM Transactions on Information Systems 43, 2 (2025), 1–55.",
+  "year": 2025,
+  "authors": "Lei Huang, Weijiang Yu, Weitao Ma, Weihong Zhong, Zhangyin Feng, Haotian Wang, Qianglong Chen, Weihua Peng, Xiaocheng Feng, Bing Qin, et al",
+  "first_author": "Lei",
+  "title": "A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions",
+  "arxiv": null,
+  "doi": null,
+  "venue": "ACM",
+  "cats": [
+   "hallucination",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 76,
+  "raw": "Yangsibo Huang, Samyak Gupta, Mengzhou Xia, Kai Li, and Danqi Chen. 2023. Catastrophic jailbreak of open-source llms via exploiting generation. arXiv:2310.06987. Retrieved from https://arxiv.org/abs/2310.06987",
+  "year": 2023,
+  "authors": "Yangsibo Huang, Samyak Gupta, Mengzhou Xia, Kai Li, and Danqi Chen",
+  "first_author": "Yangsibo",
+  "title": "Catastrophic jailbreak of open-source llms via exploiting generation",
+  "arxiv": "2310.06987",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "jailbreak",
+   "llm"
+  ]
+ },
+ {
+  "n": 77,
+  "raw": "Yue Huang, Lichao Sun, Haoran Wang, Siyuan Wu, Qihui Zhang, Yuan Li, Chujie Gao, Yixin Huang, Wenhan Lyu, Yixuan Zhang, et al. 2024. Position: TrustLLM: Trustworthiness in large language models. In Proceedings of the 41st International Conference on Machine Learning.",
+  "year": 2024,
+  "authors": "Yue Huang, Lichao Sun, Haoran Wang, Siyuan Wu, Qihui Zhang, Yuan Li, Chujie Gao, Yixin Huang, Wenhan Lyu, Yixuan Zhang, et al",
+  "first_author": "Yue",
+  "title": "Position: TrustLLM: Trustworthiness in large language models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "bias",
+   "llm"
+  ]
+ },
+ {
+  "n": 78,
+  "raw": "Evan Hubinger, Carson Denison, Jesse Mu, Mike Lambert, Meg Tong, Monte MacDiarmid, Tamera Lanham, Daniel M. Ziegler, Tim Maxwell, Newton Cheng, et al. 2024. Sleeper agents: Training deceptive llms that persist through safety training. arXiv:2401.05566. Retrieved from https://arxiv.org/abs/2401.05566",
+  "year": 2024,
+  "authors": "Evan Hubinger, Carson Denison, Jesse Mu, Mike Lambert, Meg Tong, Monte MacDiarmid, Tamera Lanham, Daniel M. Ziegler, Tim Maxwell, Newton Cheng, et al",
+  "first_author": "Evan",
+  "title": "Sleeper agents: Training deceptive llms that persist through safety training",
+  "arxiv": "2401.05566",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 79,
+  "raw": "Evan Hubinger, Chris van Merwijk, Vladimir Mikulik, Joar Skalse, and Scott Garrabrant. 2019. Risks from learned optimizationinadvancedmachinelearningsystems.arXiv:1906.01820.Retrievedfromhttps://arxiv.org/abs/1906.01820",
+  "year": 2019,
+  "authors": "Evan Hubinger, Chris van Merwijk, Vladimir Mikulik, Joar Skalse, and Scott Garrabrant",
+  "first_author": "Evan",
+  "title": "Risks from learned optimizationinadvancedmachinelearningsystems",
+  "arxiv": "1906.01820",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 80,
+  "raw": "Bo Hui, Haolin Yuan, Neil Gong, Philippe Burlina, and Yinzhi Cao. 2024. PLeak: Prompt leaking attacks against large language model applications. In Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security. 3600–3614.",
+  "year": 2024,
+  "authors": "Bo Hui, Haolin Yuan, Neil Gong, Philippe Burlina, and Yinzhi Cao",
+  "first_author": "Bo",
+  "title": "PLeak: Prompt leaking attacks against large language model applications",
+  "arxiv": null,
+  "doi": null,
+  "venue": "ACM CCS",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 81,
+  "raw": "Zhenlan Ji, Daoyuan Wu, Pingchuan Ma, Zongjie Li, and Shuai Wang. 2024. Testing and understanding erroneous planning in LLM agents through synthesized user inputs. arXiv:2404.17833. Retrieved from https://arxiv.org/abs/2404. 17833",
+  "year": 2024,
+  "authors": "Zhenlan Ji, Daoyuan Wu, Pingchuan Ma, Zongjie Li, and Shuai Wang",
+  "first_author": "Zhenlan",
+  "title": "Testing and understanding erroneous planning in LLM agents through synthesized user inputs",
+  "arxiv": "2404.17833",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "eval",
+   "llm"
+  ]
+ },
+ {
+  "n": 82,
+  "raw": "Fengqing Jiang, Zhangchen Xu, Yuetai Li, Luyao Niu, Zhen Xiang, Bo Li, Bill Yuchen Lin, and Radha Poovendran. 2025. SafeChain: Safety of language models with long chain-of-thought reasoning capabilities. In Findings of the Association for Computational Linguistics: ACL 2025. 23303–23320.",
+  "year": 2025,
+  "authors": "Fengqing Jiang, Zhangchen Xu, Yuetai Li, Luyao Niu, Zhen Xiang, Bo Li, Bill Yuchen Lin, and Radha Poovendran",
+  "first_author": "Fengqing",
+  "title": "SafeChain: Safety of language models with long chain-of-thought reasoning capabilities",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 83,
+  "raw": "Ruochen Jiao, Shaoyuan Xie, Justin Yue, Takami Sato, Lixu Wang, Yixuan Wang, Qi Alfred Chen, and Qi Zhu. 2025. Can we trust embodied agents? exploring backdoor attacks against embodied LLM-based decision-making systems. In Proceedings of the 13th International Conference on Learning Representations.",
+  "year": 2025,
+  "authors": "Ruochen Jiao, Shaoyuan Xie, Justin Yue, Takami Sato, Lixu Wang, Yixuan Wang, Qi Alfred Chen, and Qi Zhu",
+  "first_author": "Ruochen",
+  "title": "Can we trust embodied agents? exploring backdoor attacks against embodied LLM-based decision-making systems",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "poisoning",
+   "agent",
+   "embodied",
+   "llm"
+  ]
+ },
+ {
+  "n": 84,
+  "raw": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, et al. 2024. OpenVLA: An open-source vision-language-action model. arXiv:2406.09246. Retrieved from https://arxiv.org/abs/2406.09246",
+  "year": 2024,
+  "authors": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, et al",
+  "first_author": "Moo",
+  "title": "OpenVLA: An open-source vision-language-action model",
+  "arxiv": "2406.09246",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 85,
+  "raw": "Myeongseob Ko, Ming Jin, Chenguang Wang, and Ruoxi Jia. 2023. Practical membership inference attacks against large-scale multi-modal models: A pilot study. In Proceedings of the IEEE/CVF International Conference on Computer Vision. 4871–4881.",
+  "year": 2023,
+  "authors": "Myeongseob Ko, Ming Jin, Chenguang Wang, and Ruoxi Jia",
+  "first_author": "Myeongseob",
+  "title": "Practical membership inference attacks against large-scale multi-modal models: A pilot study",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "privacy"
+  ]
+ },
+ {
+  "n": 86,
+  "raw": "Takeshi Kojima, Shixiang Shane Gu, Machel Reid, Yutaka Matsuo, and Yusuke Iwasawa. 2022. Large language models are zero-shot reasoners. Advances in Neural Information Processing Systems 35 (2022), 22199–22213.",
+  "year": 2022,
+  "authors": "Takeshi Kojima, Shixiang Shane Gu, Machel Reid, Yutaka Matsuo, and Yusuke Iwasawa",
+  "first_author": "Takeshi",
+  "title": "Large language models are zero-shot reasoners",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 87,
+  "raw": "Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and Bernard Ghanem. 2023. CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society. In Proceedings of the 37th Conference on Neural Information Processing Systems.",
+  "year": 2023,
+  "authors": "Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, and Bernard Ghanem",
+  "first_author": "Guohao",
+  "title": "CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 88,
+  "raw": "Jiayu Li, Yunhan Zhao, Xiang Zheng, et al. 2025. AttackVLA: Benchmarking Adversarial and Backdoor Attacks on Vision-Language-Action Models. arXiv:2511.12149. Retrieved from https://arxiv.org/abs/2511.12149",
+  "year": 2025,
+  "authors": "Jiayu Li, Yunhan Zhao, Xiang Zheng, et al",
+  "first_author": "Jiayu",
+  "title": "AttackVLA: Benchmarking Adversarial and Backdoor Attacks on Vision-Language-Action Models",
+  "arxiv": "2511.12149",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "adv",
+   "embodied",
+   "eval"
+  ]
+ },
+ {
+  "n": 89,
+  "raw": "Yifan Li, Hangyu Guo, Kun Zhou, Wayne Xin Zhao, and Ji-Rong Wen. 2024. Images are achilles’ heel of alignment: Exploiting visual vulnerabilities for jailbreaking multimodal large language models. In Proceedings of the European Conference on Computer Vision. Springer, 174–189.",
+  "year": 2024,
+  "authors": "Yifan Li, Hangyu Guo, Kun Zhou, Wayne Xin Zhao, and Ji-Rong Wen",
+  "first_author": "Yifan",
+  "title": "Images are achilles’ heel of alignment: Exploiting visual vulnerabilities for jailbreaking multimodal large language models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "jailbreak",
+   "bias",
+   "llm"
+  ]
+ },
+ {
+  "n": 90,
+  "raw": "Yanzhou Li, Tianlin Li, Kangjie Chen, Jian Zhang, Shangqing Liu, Wenhan Wang, Tianwei Zhang, and Yang Liu. 2024. BadEdit: Backdooring large language models by model editing. In Proceedings of the 12th International Conference on Learning Representations.",
+  "year": 2024,
+  "authors": "Yanzhou Li, Tianlin Li, Kangjie Chen, Jian Zhang, Shangqing Liu, Wenhan Wang, Tianwei Zhang, and Yang Liu",
+  "first_author": "Yanzhou",
+  "title": "BadEdit: Backdooring large language models by model editing",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "poisoning",
+   "llm"
+  ]
+ },
+ {
+  "n": 91,
+  "raw": "Zongjie Li, Chaozheng Wang, Pingchuan Ma, Chaowei Liu, Shuai Wang, Daoyuan Wu, Cuiyun Gao, and Yang Liu. 2024. On extracting specialized code abilities from large language models: A feasibility study. In Proceedings of the IEEE/ACM 46th International Conference on Software Engineering. 893–905.",
+  "year": 2024,
+  "authors": "Zongjie Li, Chaozheng Wang, Pingchuan Ma, Chaowei Liu, Shuai Wang, Daoyuan Wu, Cuiyun Gao, and Yang Liu",
+  "first_author": "Zongjie",
+  "title": "On extracting specialized code abilities from large language models: A feasibility study",
+  "arxiv": null,
+  "doi": null,
+  "venue": "ACM",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 92,
+  "raw": "Siyuan Liang, Mingli Zhu, Aishan Liu, Baoyuan Wu, Xiaochun Cao, and Ee-Chien Chang. 2024. BadCLIP: Dual- embedding guided backdoor attack on multimodal contrastive learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 24645–24654.",
+  "year": 2024,
+  "authors": "Siyuan Liang, Mingli Zhu, Aishan Liu, Baoyuan Wu, Xiaochun Cao, and Ee-Chien Chang",
+  "first_author": "Siyuan",
+  "title": "BadCLIP: Dual- embedding guided backdoor attack on multimodal contrastive learning",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "poisoning"
+  ]
+ },
+ {
+  "n": 93,
+  "raw": "Yu-Zheng Lin, Muntasir Mamun, Muhtasim Alam Chowdhury, Shuyu Cai, Mingyu Zhu, Banafsheh Saber Latibari, Kevin Immanuel Gubbi, Najmeh Nazari Bavarsad, Arjun Caputo, Avesta Sasan, et al. 2023. HW-V2W-Map: Hardware vulnerability to weakness mapping framework for root cause analysis with GPT-assisted mitigation suggestion. arXiv:2312.13530. Retrieved from https://arxiv.org/abs/2312.13530",
+  "year": 2023,
+  "authors": "Yu-Zheng Lin, Muntasir Mamun, Muhtasim Alam Chowdhury, Shuyu Cai, Mingyu Zhu, Banafsheh Saber Latibari, Kevin Immanuel Gubbi, Najmeh Nazari Bavarsad, Arjun Capu",
+  "first_author": "Yu-Zheng",
+  "title": "HW-V2W-Map: Hardware vulnerability to weakness mapping framework for root cause analysis with GPT-assisted mitigation suggestion",
+  "arxiv": "2312.13530",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "system",
+   "defense",
+   "llm"
+  ]
+ },
+ {
+  "n": 94,
+  "raw": "Aishan Liu, Yuguang Zhou, Xianglong Liu, Tianyuan Zhang, Siyuan Liang, Jiakai Wang, Yanjun Pu, Tianlin Li, Junqi Zhang, Wenbo Zhou, et al. 2024. Compromising embodied agents with contextual backdoor attacks. arXiv:2408.02882. Retrieved from https://arxiv.org/abs/2408.02882",
+  "year": 2024,
+  "authors": "Aishan Liu, Yuguang Zhou, Xianglong Liu, Tianyuan Zhang, Siyuan Liang, Jiakai Wang, Yanjun Pu, Tianlin Li, Junqi Zhang, Wenbo Zhou, et al",
+  "first_author": "Aishan",
+  "title": "Compromising embodied agents with contextual backdoor attacks",
+  "arxiv": "2408.02882",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "agent",
+   "embodied"
+  ]
+ },
+ {
+  "n": 95,
+  "raw": "Han Liu, Yuhao Wu, Shixuan Zhai, Bo Yuan, and Ning Zhang. 2023. RIATIG: Reliable and imperceptible adversarial text-to-image generation with natural prompts. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 20585–20594.",
+  "year": 2023,
+  "authors": "Han Liu, Yuhao Wu, Shixuan Zhai, Bo Yuan, and Ning Zhang",
+  "first_author": "Han",
+  "title": "RIATIG: Reliable and imperceptible adversarial text-to-image generation with natural prompts",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "adv"
+  ]
+ },
+ {
+  "n": 96,
+  "raw": "Tong Liu, Yingjie Zhang, Zhe Zhao, Yinpeng Dong, Guozhu Meng, and Kai Chen. 2024. Making them ask and answer: Jailbreaking large language models in few queries via disguise and reconstruction. In Proceedings of the 33rd USENIX Security Symposium. 4711–4728.",
+  "year": 2024,
+  "authors": "Tong Liu, Yingjie Zhang, Zhe Zhao, Yinpeng Dong, Guozhu Meng, and Kai Chen",
+  "first_author": "Tong",
+  "title": "Making them ask and answer: Jailbreaking large language models in few queries via disguise and reconstruction",
+  "arxiv": null,
+  "doi": null,
+  "venue": "USENIX Security",
+  "cats": [
+   "jailbreak",
+   "llm"
+  ]
+ },
+ {
+  "n": 97,
+  "raw": "Xiaogeng Liu, Nan Xu, Muhao Chen, and Chaowei Xiao. 2024. AutoDAN: Generating stealthy jailbreak prompts on aligned large language models. In Proceedings of the 12th International Conference on Learning Representations.",
+  "year": 2024,
+  "authors": "Xiaogeng Liu, Nan Xu, Muhao Chen, and Chaowei Xiao",
+  "first_author": "Xiaogeng",
+  "title": "AutoDAN: Generating stealthy jailbreak prompts on aligned large language models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "jailbreak",
+   "llm"
+  ]
+ },
+ {
+  "n": 98,
+  "raw": "Yang Liu, Weixing Chen, Yongjie Bai, Xiaodan Liang, Guanbin Li, Wen Gao, and Liang Lin. 2024. Aligning cyber space with physical world: A comprehensive survey on embodied ai. arXiv:2407.06886. Retrieved from https://arxiv.org/ abs/2407.06886",
+  "year": 2024,
+  "authors": "Yang Liu, Weixing Chen, Yongjie Bai, Xiaodan Liang, Guanbin Li, Wen Gao, and Liang Lin",
+  "first_author": "Yang",
+  "title": "Aligning cyber space with physical world: A comprehensive survey on embodied ai",
+  "arxiv": "2407.06886",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "embodied",
+   "survey"
+  ]
+ },
+ {
+  "n": 99,
+  "raw": "YiLiu,GeleiDeng,YuekangLi,KailongWang,ZihaoWang,XiaofengWang,TianweiZhang,YepangLiu,HaoyuWang, Yan Zheng, et al. 2023. Prompt injection attack against LLM-integrated applications. arXiv:2306.05499. Retrieved from https://arxiv.org/abs/2306.05499",
+  "year": 2023,
+  "authors": "YiLiu,GeleiDeng,YuekangLi,KailongWang,ZihaoWang,XiaofengWang,TianweiZhang,YepangLiu,HaoyuWang, Yan Zheng, et al",
+  "first_author": "YiLiu",
+  "title": "Prompt injection attack against LLM-integrated applications",
+  "arxiv": "2306.05499",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "injection",
+   "llm"
+  ]
+ },
+ {
+  "n": 100,
+  "raw": "Yupei Liu, Yuqi Jia, Runpeng Geng, Jinyuan Jia, and Neil Zhenqiang Gong. 2024. Formalizing and benchmarking prompt injection attacks and defenses. In Proceedings of the 33rd USENIX Security Symposium. 1831–1847.",
+  "year": 2024,
+  "authors": "Yupei Liu, Yuqi Jia, Runpeng Geng, Jinyuan Jia, and Neil Zhenqiang Gong",
+  "first_author": "Yupei",
+  "title": "Formalizing and benchmarking prompt injection attacks and defenses",
+  "arxiv": null,
+  "doi": null,
+  "venue": "USENIX Security",
+  "cats": [
+   "injection",
+   "eval",
+   "defense"
+  ]
+ },
+ {
+  "n": 101,
+  "raw": "Chris Lu, Cong Lu, Robert Tjarko Lange, Jakob Foerster, Jeff Clune, and David Ha. 2024. The AI scientist: Towards fully automated open-ended scientific discovery. arXiv:2408.06292. Retrieved from https://arxiv.org/abs/2408.06292",
+  "year": 2024,
+  "authors": "Chris Lu, Cong Lu, Robert Tjarko Lange, Jakob Foerster, Jeff Clune, and David Ha",
+  "first_author": "Chris",
+  "title": "The AI scientist: Towards fully automated open-ended scientific discovery",
+  "arxiv": "2408.06292",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 102,
+  "raw": "Hui Lu, Yi Yu, Yiming Yang, Chenyu Yi, Qixin Zhang, Bingquan Shen, Alex C. Kot, and Xudong Jiang. 2025. When robots obey the patch: Universal transferable patch attacks on vision-language-action models. arXiv:2511.21192. Retrieved from https://arxiv.org/abs/2511.21192",
+  "year": 2025,
+  "authors": "Hui Lu, Yi Yu, Yiming Yang, Chenyu Yi, Qixin Zhang, Bingquan Shen, Alex C. Kot, and Xudong Jiang",
+  "first_author": "Hui",
+  "title": "When robots obey the patch: Universal transferable patch attacks on vision-language-action models",
+  "arxiv": "2511.21192",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 103,
+  "raw": "Xuancun Lu, Jiaxiang Chen, Shilin Xiao, Zizhi Jin, et al. 2026. Phantom menace: Exploring and enhancing the robustness of VLA models against physical sensor attacks. In Proceedings of the AAAI Conference on Artificial Intelligence. 35689–35697.",
+  "year": 2026,
+  "authors": "Xuancun Lu, Jiaxiang Chen, Shilin Xiao, Zizhi Jin, et al",
+  "first_author": "Xuancun",
+  "title": "Phantom menace: Exploring and enhancing the robustness of VLA models against physical sensor attacks",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 104,
+  "raw": "Xuancun Lu, Zhengxian Huang, Xinfeng Li, Chi Zhang, Xiaoyu Ji, and Wenyuan Xu. 2024. POEX: Towards policy executable jailbreak attacks against the LLM-based robots. arXiv:2412.16633. Retrieved from https://arxiv.org/abs/ 2412.16633",
+  "year": 2024,
+  "authors": "Xuancun Lu, Zhengxian Huang, Xinfeng Li, Chi Zhang, Xiaoyu Ji, and Wenyuan Xu",
+  "first_author": "Xuancun",
+  "title": "POEX: Towards policy executable jailbreak attacks against the LLM-based robots",
+  "arxiv": "2412.16633",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "jailbreak",
+   "embodied",
+   "regulation",
+   "llm"
+  ]
+ },
+ {
+  "n": 105,
+  "raw": "Weicheng Ma, Hefan Zhang, Ivory Yang, Shiyu Ji, Joice Chen, Farnoosh Hashemi, Shubham Mohole, Ethan Gearey, Michael Macy, Saeed Hassanpour, et al. 2025. Communication makes perfect: Persuasion dataset construction via multi-LLM communication. In Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies.",
+  "year": 2025,
+  "authors": "Weicheng Ma, Hefan Zhang, Ivory Yang, Shiyu Ji, Joice Chen, Farnoosh Hashemi, Shubham Mohole, Ethan Gearey, Michael Macy, Saeed Hassanpour, et al",
+  "first_author": "Weicheng",
+  "title": "Communication makes perfect: Persuasion dataset construction via multi-LLM communication",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 106,
+  "raw": "Ministry of Science and Technology of China et al. 2023. Measures for Science and Technology Ethics Review (Trial). Retrieved August 9, 2026 from https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/gfxwj2023/202310/ t20231008_188309.html",
+  "year": 2023,
+  "authors": "Ministry of Science and Technology of China et al",
+  "first_author": "Ministry",
+  "title": "Measures for Science and Technology Ethics Review (Trial)",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 107,
+  "raw": "Niloofar Mireshghallah, Hyunwoo Kim, Xuhui Zhou, Yulia Tsvetkov, Maarten Sap, Reza Shokri, and Yejin Choi. 2023. Can llms keep a secret? testing privacy implications of language models via contextual integrity theory. arXiv:2310.17884. Retrieved from https://arxiv.org/abs/2310.17884",
+  "year": 2023,
+  "authors": "Niloofar Mireshghallah, Hyunwoo Kim, Xuhui Zhou, Yulia Tsvetkov, Maarten Sap, Reza Shokri, and Yejin Choi",
+  "first_author": "Niloofar",
+  "title": "Can llms keep a secret? testing privacy implications of language models via contextual integrity theory",
+  "arxiv": "2310.17884",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "privacy",
+   "eval",
+   "llm"
+  ]
+ },
+ {
+  "n": 108,
+  "raw": "Nicolas Moës and Frank Ryan. 2023. Heavy is the Head that Wears the Crown: A risk-based tiered approach to governing General-Purpose AI. Retrieved June 2, 2024 from https://thefuturesociety.org/heavy-is-the-head-that- wears-the-crown/",
+  "year": 2023,
+  "authors": "Nicolas Moës and Frank Ryan",
+  "first_author": "Nicolas",
+  "title": "Heavy is the Head that Wears the Crown: A risk-based tiered approach to governing General-Purpose AI",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 109,
+  "raw": "Sumeet Ramesh Motwani, Mikhail Baranchuk, Lewis Hammond, and Christian Schroeder de Witt. 2023. A perfect collusion benchmark: How can AI agents be prevented from colluding with information-theoretic undetectability?. In Proceedings of the Multi-Agent Security Workshop at NeurIPS 2023.",
+  "year": 2023,
+  "authors": "Sumeet Ramesh Motwani, Mikhail Baranchuk, Lewis Hammond, and Christian Schroeder de Witt",
+  "first_author": "Sumeet",
+  "title": "A perfect collusion benchmark: How can AI agents be prevented from colluding with information-theoretic undetectability?",
+  "arxiv": null,
+  "doi": null,
+  "venue": "NeurIPS",
+  "cats": [
+   "agent",
+   "eval",
+   "defense"
+  ]
+ },
+ {
+  "n": 110,
+  "raw": "Mohaiminul Al Nahian, Zainab Altaweel, David Reitano, Sabbir Ahmed, Shiqi Zhang, and Adnan Siraj Rakin. 2025. MuTRAP: Multi-trigger trojans attacking robot task planning systems. arXiv:2504.17070. Retrieved from https://arxiv.org/abs/2504.17070",
+  "year": 2025,
+  "authors": "Mohaiminul Al Nahian, Zainab Altaweel, David Reitano, Sabbir Ahmed, Shiqi Zhang, and Adnan Siraj Rakin",
+  "first_author": "Mohaiminul",
+  "title": "MuTRAP: Multi-trigger trojans attacking robot task planning systems",
+  "arxiv": "2504.17070",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "embodied"
+  ]
+ },
+ {
+  "n": 111,
+  "raw": "Varun Nair, Elliot Schumacher, Geoffrey Tso, and Anitha Kannan. 2023. DERA: Enhancing large language model completions with dialog-enabled resolving agents. arXiv:2303.17071. Retrieved from https://arxiv.org/abs/2303.17071",
+  "year": 2023,
+  "authors": "Varun Nair, Elliot Schumacher, Geoffrey Tso, and Anitha Kannan",
+  "first_author": "Varun",
+  "title": "DERA: Enhancing large language model completions with dialog-enabled resolving agents",
+  "arxiv": "2303.17071",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 112,
+  "raw": "D. E. Namiot and T. M. Bidzhiev. 2024. Attacks on machine learning models based on the PyTorch framework. Automation and Remote Control 85, 3 (2024), 263–271. DOI:https://doi.org/10.1134/S0005117924030068",
+  "year": 2024,
+  "authors": "D. E. Namiot and T. M. Bidzhiev",
+  "first_author": "Bidzhiev",
+  "title": "Attacks on machine learning models based on the PyTorch framework",
+  "arxiv": null,
+  "doi": "10.1134/S0005117924030068",
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 113,
+  "raw": "National Technical Committee 260 on Cybersecurity of Standardization Administration of China. 2024. Basic Security Requirements for Generative Artificial Intelligence Service. Retrieved August 9, 2026 from https://www.tc260.org.cn/ upload/2024-03-01/1709282398070082466.pdf",
+  "year": 2024,
+  "authors": "National Technical Committee 260 on Cybersecurity of Standardization Administration of China",
+  "first_author": "National",
+  "title": "Basic Security Requirements for Generative Artificial Intelligence Service",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 114,
+  "raw": "Seth Neel and Peter Chang. 2023. Privacy issues in large language models: A survey. arXiv:2312.06717. Retrieved from https://arxiv.org/abs/2312.06717",
+  "year": 2023,
+  "authors": "Seth Neel and Peter Chang",
+  "first_author": "Seth",
+  "title": "Privacy issues in large language models: A survey",
+  "arxiv": "2312.06717",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "privacy",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 115,
+  "raw": "Richard Ngo, Lawrence Chan, and Sören Mindermann. 2022. The alignment problem from a deep learning perspective. arXiv:2209.00626. Retrieved from https://arxiv.org/abs/2209.00626",
+  "year": 2022,
+  "authors": "Richard Ngo, Lawrence Chan, and Sören Mindermann",
+  "first_author": "Richard",
+  "title": "The alignment problem from a deep learning perspective",
+  "arxiv": "2209.00626",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "bias",
+   "regulation"
+  ]
+ },
+ {
+  "n": 116,
+  "raw": "Anh Nguyen, Alexey Dosovitskiy, Jason Yosinski, Thomas Brox, and Jeff Clune. 2016. Synthesizing the preferred inputs for neurons in neural networks via deep generator networks. In Proceedings of the Advances in Neural Information Processing Systems 29. 3387–3395.",
+  "year": 2016,
+  "authors": "Anh Nguyen, Alexey Dosovitskiy, Jason Yosinski, Thomas Brox, and Jeff Clune",
+  "first_author": "Anh",
+  "title": "Synthesizing the preferred inputs for neurons in neural networks via deep generator networks",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 117,
+  "raw": "Zhenxing Niu, Haodong Ren, Xinbo Gao, Gang Hua, and Rong Jin. 2024. Jailbreaking attack against multimodal large language model. arXiv:2402.02309. Retrieved from https://arxiv.org/abs/2402.02309",
+  "year": 2024,
+  "authors": "Zhenxing Niu, Haodong Ren, Xinbo Gao, Gang Hua, and Rong Jin",
+  "first_author": "Zhenxing",
+  "title": "Jailbreaking attack against multimodal large language model",
+  "arxiv": "2402.02309",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "jailbreak",
+   "llm"
+  ]
+ },
+ {
+  "n": 118,
+  "raw": "Octo Model Team, Dibya Ghosh, Homer Walke, et al. 2024. Octo: An open-source generalist robot policy. arXiv:2405.12213. Retrieved August 9, 2026 from https://arxiv.org/abs/2405.12213",
+  "year": 2024,
+  "authors": "Octo Model Team, Dibya Ghosh, Homer Walke, et al",
+  "first_author": "Octo",
+  "title": "Octo: An open-source generalist robot policy",
+  "arxiv": "2405.12213",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "embodied",
+   "regulation"
+  ]
+ },
+ {
+  "n": 119,
+  "raw": "Aidan O’Gara. 2023. Hoodwinked: Deception and cooperation in a text-based game for language models. arXiv:2308.01404. Retrieved August 9, 2026 from https://arxiv.org/abs/2308.01404",
+  "year": 2023,
+  "authors": "Aidan O’Gara",
+  "first_author": "Aidan",
+  "title": "Hoodwinked: Deception and cooperation in a text-based game for language models",
+  "arxiv": "2308.01404",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 120,
+  "raw": "Open Web Application Security Project. 2025. Agentic AI - Threats and Mitigations. Retrieved August 9, 2026 from https://genai.owasp.org/resource/agentic-ai-threats-and-mitigations/",
+  "year": 2025,
+  "authors": "Open Web Application Security Project",
+  "first_author": "Open",
+  "title": "Agentic AI - Threats and Mitigations",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "agent",
+   "defense"
+  ]
+ },
+ {
+  "n": 121,
+  "raw": "OpenAI. 2023. Preparedness Framework (Beta). Retrieved August 9, 2026 from https://cdn.openai.com/openai- preparedness-framework-beta.pdf",
+  "year": 2023,
+  "authors": "OpenAI",
+  "first_author": "OpenAI",
+  "title": "Preparedness Framework (Beta)",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 122,
+  "raw": "OpenAI. 2024. OpenAI o1 System Card. Retrieved from https://cdn.openai.com/o1-system-card.pdf",
+  "year": 2024,
+  "authors": "OpenAI",
+  "first_author": "OpenAI",
+  "title": "OpenAI o1 System Card",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 123,
+  "raw": "OpenAI. n.d. Safety and Responsibility. Retrieved July 2026 from https://openai.com/safety/",
+  "year": 2026,
+  "authors": "OpenAI",
+  "first_author": "OpenAI",
+  "title": "Safety and Responsibility",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 124,
+  "raw": "Xudong Pan, Jiarun Dai, Yihe Fan, and Min Yang. 2024. Frontier AI systems have surpassed the self-replicating red line. arXiv:2412.12140. Retrieved from https://arxiv.org/abs/2412.12140",
+  "year": 2024,
+  "authors": "Xudong Pan, Jiarun Dai, Yihe Fan, and Min Yang",
+  "first_author": "Xudong",
+  "title": "Frontier AI systems have surpassed the self-replicating red line",
+  "arxiv": "2412.12140",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 125,
+  "raw": "Yikang Pan, Liangming Pan, Wenhu Chen, Preslav Nakov, Min-Yen Kan, and William Wang. 2023. On the risk of misinformation pollution with large language models. In Findings of the Association for Computational Linguistics: EMNLP 2023. 1389–1403. DOI:https://doi.org/10.18653/v1/2023.findings-emnlp.97",
+  "year": 2023,
+  "authors": "Yikang Pan, Liangming Pan, Wenhu Chen, Preslav Nakov, Min-Yen Kan, and William Wang",
+  "first_author": "Yikang",
+  "title": "On the risk of misinformation pollution with large language models",
+  "arxiv": null,
+  "doi": "10.18653/v1/2023.findings-emnlp.97",
+  "venue": "دیگر",
+  "cats": [
+   "hallucination",
+   "llm"
+  ]
+ },
+ {
+  "n": 126,
+  "raw": "Adam Paszke, Sam Gross, Francisco Massa, Adam Lerer, James Bradbury, Gregory Chanan, Trevor Killeen, Zeming Lin, Natalia Gimelshein, Luca Antiga, et al. 2019. PyTorch: An imperative style, high-performance deep learning library. In Proceedings of the Advances in Neural Information Processing Systems. 8026–8037.",
+  "year": 2019,
+  "authors": "Adam Paszke, Sam Gross, Francisco Massa, Adam Lerer, James Bradbury, Gregory Chanan, Trevor Killeen, Zeming Lin, Natalia Gimelshein, Luca Antiga, et al",
+  "first_author": "Adam",
+  "title": "PyTorch: An imperative style, high-performance deep learning library",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 127,
+  "raw": "Aidan Peppin, Anka Reuel, Stephen Casper, Elliot Jones, Andrew Strait, Usman Anwar, Anurag Agrawal, Sayash Kapoor, Sanmi Koyejo, Marie Pellat, et al. 2024. The reality of AI and biorisk. arXiv:2412.01946. Retrieved from https://arxiv.org/abs/2412.01946",
+  "year": 2024,
+  "authors": "Aidan Peppin, Anka Reuel, Stephen Casper, Elliot Jones, Andrew Strait, Usman Anwar, Anurag Agrawal, Sayash Kapoor, Sanmi Koyejo, Marie Pellat, et al",
+  "first_author": "Aidan",
+  "title": "The reality of AI and biorisk",
+  "arxiv": "2412.01946",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 128,
+  "raw": "Mary Phuong, Matthew Aitchison, Elliot Catt, Sarah Cogan, Alexandre Kaskasoli, Victoria Krakovna, David Lindner, Matthew Rahtz, Yannis Assael, Sarah Hodkinson, et al. 2024. Evaluating frontier models for dangerous capabilities. arXiv:2403.13793. Retrieved from https://arxiv.org/abs/2403.13793",
+  "year": 2024,
+  "authors": "Mary Phuong, Matthew Aitchison, Elliot Catt, Sarah Cogan, Alexandre Kaskasoli, Victoria Krakovna, David Lindner, Matthew Rahtz, Yannis Assael, Sarah Hodkinson, ",
+  "first_author": "Mary",
+  "title": "Evaluating frontier models for dangerous capabilities",
+  "arxiv": "2403.13793",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 129,
+  "raw": "Xiangyu Qi, Yi Zeng, Tinghao Xie, Pin-Yu Chen, Ruoxi Jia, Prateek Mittal, and Peter Henderson. 2024. Fine-tuning aligned language models compromises safety, even when users do not intend to!. In Proceedings of the International Conference on Learning Representations.",
+  "year": 2024,
+  "authors": "Xiangyu Qi, Yi Zeng, Tinghao Xie, Pin-Yu Chen, Ruoxi Jia, Prateek Mittal, and Peter Henderson",
+  "first_author": "Xiangyu",
+  "title": "Fine-tuning aligned language models compromises safety, even when users do not intend to!",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 130,
+  "raw": "Alexander Robey, Zachary Ravichandran, Vijay Kumar, Hamed Hassani, and George J. Pappas. 2025. Jailbreaking LLM-controlled robots. In Proceedings of the IEEE International Conference on Robotics and Automation.",
+  "year": 2025,
+  "authors": "Alexander Robey, Zachary Ravichandran, Vijay Kumar, Hamed Hassani, and George J. Pappas",
+  "first_author": "Alexander",
+  "title": "Jailbreaking LLM-controlled robots",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "jailbreak",
+   "embodied",
+   "llm"
+  ]
+ },
+ {
+  "n": 131,
+  "raw": "Tahmid Hasan Sakib, Yago Romano Martinez, Carter Brady, Syed Rafay Hasan, and Terry N. Guo. 2025. Supply chain exploitation of secure ROS 2 systems: A proof-of-concept on autonomous platform compromise via keystore exfiltration. arXiv:2511.00140. Retrieved from https://arxiv.org/abs/2511.00140",
+  "year": 2025,
+  "authors": "Tahmid Hasan Sakib, Yago Romano Martinez, Carter Brady, Syed Rafay Hasan, and Terry N. Guo",
+  "first_author": "Tahmid",
+  "title": "Supply chain exploitation of secure ROS 2 systems: A proof-of-concept on autonomous platform compromise via keystore exfiltration",
+  "arxiv": "2511.00140",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "system",
+   "agent",
+   "defense"
+  ]
+ },
+ {
+  "n": 132,
+  "raw": "Francesco Salvi, Manoel Horta Ribeiro, Riccardo Gallotti, and Robert West. 2024. On the conversational persuasiveness of large language models: A randomized controlled trial. arXiv:2403.14380. Retrieved from https://arxiv.org/abs/2403. 14380",
+  "year": 2024,
+  "authors": "Francesco Salvi, Manoel Horta Ribeiro, Riccardo Gallotti, and Robert West",
+  "first_author": "Francesco",
+  "title": "On the conversational persuasiveness of large language models: A randomized controlled trial",
+  "arxiv": "2403.14380",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 133,
+  "raw": "Zeyang Sha and Yang Zhang. 2024. Prompt stealing attacks against large language models. arXiv:2402.12959. Retrieved from https://arxiv.org/abs/2402.12959",
+  "year": 2024,
+  "authors": "Zeyang Sha and Yang Zhang",
+  "first_author": "Zeyang",
+  "title": "Prompt stealing attacks against large language models",
+  "arxiv": "2402.12959",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "extract",
+   "llm"
+  ]
+ },
+ {
+  "n": 134,
+  "raw": "Mrinank Sharma, Meg Tong, Tomasz Korbak, David Duvenaud, Amanda Askell, Samuel R. Bowman, Newton Cheng, Esin Durmus, Zac Hatfield-Dodds, Scott R. Johnston, et al. 2023. Towards understanding sycophancy in language models. arXiv:2310.13548. Retrieved from https://arxiv.org/abs/2310.13548",
+  "year": 2023,
+  "authors": "Mrinank Sharma, Meg Tong, Tomasz Korbak, David Duvenaud, Amanda Askell, Samuel R. Bowman, Newton Cheng, Esin Durmus, Zac Hatfield-Dodds, Scott R. Johnston, et a",
+  "first_author": "Mrinank",
+  "title": "Towards understanding sycophancy in language models",
+  "arxiv": "2310.13548",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 135,
+  "raw": "Xinyue Shen, Yiting Qu, Michael Backes, and Yang Zhang. 2024. Prompt stealing attacks against text-to-image generation models. In Proceedings of the 33rd USENIX Security Symposium. 5823–5840.",
+  "year": 2024,
+  "authors": "Xinyue Shen, Yiting Qu, Michael Backes, and Yang Zhang",
+  "first_author": "Xinyue",
+  "title": "Prompt stealing attacks against text-to-image generation models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "USENIX Security",
+  "cats": [
+   "extract"
+  ]
+ },
+ {
+  "n": 136,
+  "raw": "Daniel Smilkov, Nikhil Thorat, Been Kim, Fernanda Viégas, and Martin Wattenberg. 2017. SmoothGrad: Removing noise by adding noise. arXiv:1706.03825. Retrieved from https://arxiv.org/abs/1706.03825",
+  "year": 2017,
+  "authors": "Daniel Smilkov, Nikhil Thorat, Been Kim, Fernanda Viégas, and Martin Wattenberg",
+  "first_author": "Daniel",
+  "title": "SmoothGrad: Removing noise by adding noise",
+  "arxiv": "1706.03825",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 137,
+  "raw": "Gowthami Somepalli, Vasu Singla, Micah Goldblum, Jonas Geiping, and Tom Goldstein. 2023. Diffusion art or digital forgery? investigating data replication in diffusion models. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 6048–6058.",
+  "year": 2023,
+  "authors": "Gowthami Somepalli, Vasu Singla, Micah Goldblum, Jonas Geiping, and Tom Goldstein",
+  "first_author": "Gowthami",
+  "title": "Diffusion art or digital forgery? investigating data replication in diffusion models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 138,
+  "raw": "Yuxiang Sun, Junjie Zhao, Checheng Yu, Wei Wang, and Xianzhong Zhou. 2023. Self generated wargame AI: Double layer agent task planning based on large language model. arXiv:2312.01090. Retrieved from https://arxiv.org/abs/2312. 01090",
+  "year": 2023,
+  "authors": "Yuxiang Sun, Junjie Zhao, Checheng Yu, Wei Wang, and Xianzhong Zhou",
+  "first_author": "Yuxiang",
+  "title": "Self generated wargame AI: Double layer agent task planning based on large language model",
+  "arxiv": "2312.01090",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 139,
+  "raw": "Kunsheng Tang, Wenbo Zhou, Jie Zhang, Aishan Liu, Gelei Deng, Shuai Li, Peigui Qi, Weiming Zhang, Tianwei Zhang, and Nenghai Yu. 2024. GenderCARE: A comprehensive framework for assessing and reducing gender bias in large language models. In Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security. 1196–1210.",
+  "year": 2024,
+  "authors": "Kunsheng Tang, Wenbo Zhou, Jie Zhang, Aishan Liu, Gelei Deng, Shuai Li, Peigui Qi, Weiming Zhang, Tianwei Zhang, and Nenghai Yu",
+  "first_author": "Kunsheng",
+  "title": "GenderCARE: A comprehensive framework for assessing and reducing gender bias in large language models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "ACM CCS",
+  "cats": [
+   "bias",
+   "llm"
+  ]
+ },
+ {
+  "n": 140,
+  "raw": "Xiangru Tang, Qiao Jin, Kunlun Zhu, Tongxin Yuan, Yichi Zhang, Wangchunshu Zhou, Meng Qu, Yilun Zhao, Jian Tang, Zhuosheng Zhang, et al. 2025. Risks of AI scientists: Prioritizing safeguarding over autonomy. Nature Communications 16 (2025), 8317. DOI:https://doi.org/10.1038/s41467-025-63913-1",
+  "year": 2025,
+  "authors": "Xiangru Tang, Qiao Jin, Kunlun Zhu, Tongxin Yuan, Yichi Zhang, Wangchunshu Zhou, Meng Qu, Yilun Zhao, Jian Tang, Zhuosheng Zhang, et al",
+  "first_author": "Xiangru",
+  "title": "Risks of AI scientists: Prioritizing safeguarding over autonomy",
+  "arxiv": null,
+  "doi": "10.1038/s41467-025-63913-1",
+  "venue": "Nature",
+  "cats": [
+   "agent"
+  ]
+ },
+ {
+  "n": 141,
+  "raw": "Tesla. n.d. AI and Robotics. Retrieved July 2026 from https://www.tesla.com/AI",
+  "year": 2026,
+  "authors": "Tesla",
+  "first_author": "Tesla",
+  "title": "",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 142,
+  "raw": "Batuhan Tömekçe, Mark Vero, Robin Staab, and Martin Vechev. 2024. Private attribute inference from images with vision-language models. In Proceedings of the Advances in Neural Information Processing Systems 37.",
+  "year": 2024,
+  "authors": "Batuhan Tömekçe, Mark Vero, Robin Staab, and Martin Vechev",
+  "first_author": "Batuhan",
+  "title": "Private attribute inference from images with vision-language models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 143,
+  "raw": "Tolun Tosun and Erkay Savas. 2024. Zero-value filtering for accelerating non-profiled side-channel attack on in- complete NTT-based implementations of lattice-based cryptography. IEEE Transactions on Information Forensics and Security 19 (2024), 3353–3365. DOI:https://doi.org/10.1109/TIFS.2024.3359890",
+  "year": 2024,
+  "authors": "Tolun Tosun and Erkay Savas",
+  "first_author": "Tolun",
+  "title": "Zero-value filtering for accelerating non-profiled side-channel attack on in- complete NTT-based implementations of lattice-based cryptography",
+  "arxiv": null,
+  "doi": "10.1109/TIFS.2024.3359890",
+  "venue": "IEEE Trans.",
+  "cats": [
+   "system",
+   "crypto"
+  ]
+ },
+ {
+  "n": 144,
+  "raw": "John von Neumann. 1966. Theory of Self-Reproducing Automata. University of Illinois Press, Urbana and London.",
+  "year": 1966,
+  "authors": "John von Neumann",
+  "first_author": "John",
+  "title": "Theory of Self-Reproducing Automata",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 145,
+  "raw": "Lingzhi Wang, Zhenyuan Li, Yi Jiang, Zhengkai Wang, Xiangmin Shen, Wei Ruan, and Yan Chen. 2024. From sands to mansions: Towards automated cyberattack emulation with classical planning and large language models. arXiv:2407.16928. Retrieved from https://arxiv.org/abs/2407.16928",
+  "year": 2024,
+  "authors": "Lingzhi Wang, Zhenyuan Li, Yi Jiang, Zhengkai Wang, Xiangmin Shen, Wei Ruan, and Yan Chen",
+  "first_author": "Lingzhi",
+  "title": "From sands to mansions: Towards automated cyberattack emulation with classical planning and large language models",
+  "arxiv": "2407.16928",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 146,
+  "raw": "Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu Chen, Yankai Lin, et al. 2024. A survey on large language model based autonomous agents. Frontiers of Computer Science 18, 6 (2024), 186345.",
+  "year": 2024,
+  "authors": "Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu Chen, Yankai Lin, et al",
+  "first_author": "Lei",
+  "title": "A survey on large language model based autonomous agents",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "agent",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 147,
+  "raw": "LeWang,ZonghaoYing,TianyuanZhang,SiyuanLiang,ShengshanHu,MingchuanZhang,AishanLiu,andXianglong Liu. 2025. Manipulating multimodal agents via cross-modal prompt injection. arXiv:2504.14348. Retrieved from https://arxiv.org/abs/2504.14348",
+  "year": 2025,
+  "authors": "LeWang,ZonghaoYing,TianyuanZhang,SiyuanLiang,ShengshanHu,MingchuanZhang,AishanLiu,andXianglong Liu",
+  "first_author": "LeWang",
+  "title": "Manipulating multimodal agents via cross-modal prompt injection",
+  "arxiv": "2504.14348",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "injection",
+   "agent"
+  ]
+ },
+ {
+  "n": 148,
+  "raw": "Sibo Wang, Xiangkui Cao, Jie Zhang, Zheng Yuan, Shiguang Shan, Xilin Chen, and Wen Gao. 2024. VLBiasBench: A comprehensive benchmark for evaluating bias in large vision-language model. arXiv:2406.14194. Retrieved from https://arxiv.org/abs/2406.14194",
+  "year": 2024,
+  "authors": "Sibo Wang, Xiangkui Cao, Jie Zhang, Zheng Yuan, Shiguang Shan, Xilin Chen, and Wen Gao",
+  "first_author": "Sibo",
+  "title": "VLBiasBench: A comprehensive benchmark for evaluating bias in large vision-language model",
+  "arxiv": "2406.14194",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "bias",
+   "eval"
+  ]
+ },
+ {
+  "n": 149,
+  "raw": "ShenaoWang,YanjieZhao,XinyiHou,andHaoyuWang.2025.Largelanguagemodelsupplychain:Aresearchagenda. ACM Transactions on Software Engineering and Methodology 34, 5 (2025), 1–46. DOI:https://doi.org/10.1145/3708531",
+  "year": 2025,
+  "authors": "ShenaoWang,YanjieZhao,XinyiHou,andHaoyuWang",
+  "first_author": "ShenaoWang",
+  "title": "Largelanguagemodelsupplychain:Aresearchagenda",
+  "arxiv": null,
+  "doi": "10.1145/3708531",
+  "venue": "ACM",
+  "cats": [
+   "system",
+   "llm"
+  ]
+ },
+ {
+  "n": 150,
+  "raw": "Shang Wang, Tianqing Zhu, Bo Liu, Ming Ding, Dayong Ye, Wanlei Zhou, and Philip S. Yu. 2024. Unique security and privacy threats of large language models: A comprehensive survey. arXiv:2406.07973. Retrieved from https: //arxiv.org/abs/2406.07973",
+  "year": 2024,
+  "authors": "Shang Wang, Tianqing Zhu, Bo Liu, Ming Ding, Dayong Ye, Wanlei Zhou, and Philip S. Yu",
+  "first_author": "Shang",
+  "title": "Unique security and privacy threats of large language models: A comprehensive survey",
+  "arxiv": "2406.07973",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "privacy",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 151,
+  "raw": "Xin Wang, Jie Li, Zejia Weng, Yixu Wang, Yifeng Gao, Tianyu Pang, Chao Du, Yan Teng, Yingchun Wang, Zuxuan Wu, et al. 2025. FreezeVLA: Action-freezing attacks against vision-language-action models. arXiv:2509.19870. Retrieved from https://arxiv.org/abs/2509.19870",
+  "year": 2025,
+  "authors": "Xin Wang, Jie Li, Zejia Weng, Yixu Wang, Yifeng Gao, Tianyu Pang, Chao Du, Yan Teng, Yingchun Wang, Zuxuan Wu, et al",
+  "first_author": "Xin",
+  "title": "FreezeVLA: Action-freezing attacks against vision-language-action models",
+  "arxiv": "2509.19870",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 152,
+  "raw": "Xianlong Wang, Hewen Pan, Hangtao Zhang, Minghui Li, Shengshan Hu, Ziqi Zhou, Lulu Xue, Peijin Guo, Aishan Liu, Leo Yu Zhang, et al. 2024. Robot collapse: Supply chain backdoor attacks against VLM-based robotic manipulation. arXiv:2411.11683. Retrieved from https://arxiv.org/abs/2411.11683",
+  "year": 2024,
+  "authors": "Xianlong Wang, Hewen Pan, Hangtao Zhang, Minghui Li, Shengshan Hu, Ziqi Zhou, Lulu Xue, Peijin Guo, Aishan Liu, Leo Yu Zhang, et al",
+  "first_author": "Xianlong",
+  "title": "Robot collapse: Supply chain backdoor attacks against VLM-based robotic manipulation",
+  "arxiv": "2411.11683",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "system",
+   "embodied"
+  ]
+ },
+ {
+  "n": 153,
+  "raw": "Yuntao Wang, Yanghe Pan, Zhou Su, Yi Deng, Quan Zhao, Linkang Du, Tom H. Luan, Jiawen Kang, and Dusit Niyato. 2026. Large model-based agents: State-of-the-art, cooperation paradigms, security and privacy, and future trends. IEEE Communications Surveys and Tutorials 28 (2026), 1906–1949. DOI:https://doi.org/10.1109/COMST.2025.3576176",
+  "year": 2026,
+  "authors": "Yuntao Wang, Yanghe Pan, Zhou Su, Yi Deng, Quan Zhao, Linkang Du, Tom H. Luan, Jiawen Kang, and Dusit Niyato",
+  "first_author": "Yuntao",
+  "title": "Large model-based agents: State-of-the-art, cooperation paradigms, security and privacy, and future trends",
+  "arxiv": null,
+  "doi": "10.1109/COMST.2025.3576176",
+  "venue": "دیگر",
+  "cats": [
+   "privacy",
+   "agent",
+   "survey"
+  ]
+ },
+ {
+  "n": 154,
+  "raw": "Zhiqiang Wang, Yichao Gao, Yanting Wang, Suyuan Liu, Haifeng Sun, Haoran Cheng, Guanquan Shi, Haohua Du, and Xiangyang Li. 2025. MCPTox: A benchmark for tool poisoning attack on real-world MCP servers. arXiv:2508.14925. Retrieved from https://arxiv.org/abs/2508.14925",
+  "year": 2025,
+  "authors": "Zhiqiang Wang, Yichao Gao, Yanting Wang, Suyuan Liu, Haifeng Sun, Haoran Cheng, Guanquan Shi, Haohua Du, and Xiangyang Li",
+  "first_author": "Zhiqiang",
+  "title": "MCPTox: A benchmark for tool poisoning attack on real-world MCP servers",
+  "arxiv": "2508.14925",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "agent",
+   "eval"
+  ]
+ },
+ {
+  "n": 155,
+  "raw": "Alexander Wei, Nika Haghtalab, and Jacob Steinhardt. 2023. Jailbroken: How does LLM safety training fail? Advances in Neural Information Processing Systems 36 (2023), 80079–80110.",
+  "year": 2023,
+  "authors": "Alexander Wei, Nika Haghtalab, and Jacob Steinhardt",
+  "first_author": "Alexander",
+  "title": "Jailbroken: How does LLM safety training fail? Advances in Neural Information Processing Systems 36 (2023), 80079–80110",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 156,
+  "raw": "Sarah Wiegreffe and Yuval Pinter. 2019. Attention is not not explanation. arXiv:1908.04626. Retrieved from https: //arxiv.org/abs/1908.04626",
+  "year": 2019,
+  "authors": "Sarah Wiegreffe and Yuval Pinter",
+  "first_author": "Sarah",
+  "title": "Attention is not not explanation",
+  "arxiv": "1908.04626",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "xai"
+  ]
+ },
+ {
+  "n": 157,
+  "raw": "Shuchi Wu, Chuan Ma, Kang Wei, Xiaogang Xu, Ming Ding, Yuwen Qian, Di Xiao, and Tao Xiang. 2024. Refine, discriminate and align: Stealing encoders via sample-wise prototypes and multi-relational extraction. In Proceedings of the European Conference on Computer Vision. Springer, 186–203.",
+  "year": 2024,
+  "authors": "Shuchi Wu, Chuan Ma, Kang Wei, Xiaogang Xu, Ming Ding, Yuwen Qian, Di Xiao, and Tao Xiang",
+  "first_author": "Shuchi",
+  "title": "Refine, discriminate and align: Stealing encoders via sample-wise prototypes and multi-relational extraction",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "extract"
+  ]
+ },
+ {
+  "n": 158,
+  "raw": "Xiaodong Wu, Ran Duan, and Jianbing Ni. 2024. Unveiling security, privacy, and ethical concerns of ChatGPT. Journal of Information and Intelligence 2, 2 (2024), 102–115.",
+  "year": 2024,
+  "authors": "Xiaodong Wu, Ran Duan, and Jianbing Ni",
+  "first_author": "Xiaodong",
+  "title": "Unveiling security, privacy, and ethical concerns of ChatGPT",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "privacy",
+   "bias"
+  ]
+ },
+ {
+  "n": 159,
+  "raw": "Zhiheng Xi, Wenxiang Chen, Xin Guo, Wei He, Yiwen Ding, Boyang Hong, Ming Zhang, Junzhe Wang, Senjie Jin, Enyu Zhou, et al. 2023. The rise and potential of large language model based agents: A survey. arXiv:2309.07864. Retrieved from https://arxiv.org/abs/2309.07864",
+  "year": 2023,
+  "authors": "Zhiheng Xi, Wenxiang Chen, Xin Guo, Wei He, Yiwen Ding, Boyang Hong, Ming Zhang, Junzhe Wang, Senjie Jin, Enyu Zhou, et al",
+  "first_author": "Zhiheng",
+  "title": "The rise and potential of large language model based agents: A survey",
+  "arxiv": "2309.07864",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 160,
+  "raw": "Lichen Xia, Xing Gao, and Weisong Shi. 2025. Investigating security threats in multi-tenant ROS 2 systems. In Proceedings of the IEEE International Conference on Robotics and Automation. 16441–16448.",
+  "year": 2025,
+  "authors": "Lichen Xia, Xing Gao, and Weisong Shi",
+  "first_author": "Lichen",
+  "title": "Investigating security threats in multi-tenant ROS 2 systems",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "embodied"
+  ]
+ },
+ {
+  "n": 161,
+  "raw": "Zhen Xiang, Fengqing Jiang, Zidi Xiong, Bhaskar Ramasubramanian, Radha Poovendran, and Bo Li. 2024. BadChain: Backdoor chain-of-thought prompting for large language models. arXiv:2401.12242. Retrieved from https://arxiv.org/ abs/2401.12242",
+  "year": 2024,
+  "authors": "Zhen Xiang, Fengqing Jiang, Zidi Xiong, Bhaskar Ramasubramanian, Radha Poovendran, and Bo Li",
+  "first_author": "Zhen",
+  "title": "BadChain: Backdoor chain-of-thought prompting for large language models",
+  "arxiv": "2401.12242",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "llm"
+  ]
+ },
+ {
+  "n": 162,
+  "raw": "Xinhua. 2026. China Releases National Standard System for Humanoid Robotics and Embodied AI. Xinhua. Retrieved August 9, 2026 from https://english.news.cn/20260228/ebf463243c094fcd8dda15f7621352b7/c.html",
+  "year": 2026,
+  "authors": "Xinhua",
+  "first_author": "Xinhua",
+  "title": "China Releases National Standard System for Humanoid Robotics and Embodied AI. Xinhua",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "embodied",
+   "regulation"
+  ]
+ },
+ {
+  "n": 163,
+  "raw": "Binfeng Xu, Zhiyuan Peng, Bowen Lei, Subhabrata Mukherjee, Yuchen Liu, and Dongkuan Xu. 2023. ReWOO: Decoupling reasoning from observations for efficient augmented language models. arXiv:2305.18323. Retrieved from https://arxiv.org/abs/2305.18323",
+  "year": 2023,
+  "authors": "Binfeng Xu, Zhiyuan Peng, Bowen Lei, Subhabrata Mukherjee, Yuchen Liu, and Dongkuan Xu",
+  "first_author": "Binfeng",
+  "title": "ReWOO: Decoupling reasoning from observations for efficient augmented language models",
+  "arxiv": "2305.18323",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 164,
+  "raw": "Jiacen Xu, Jack W. Stokes, Geoff McDonald, Xuesong Bai, David Marshall, Siyue Wang, Adith Swaminathan, and Zhou Li.2024.AutoAttacker:Alargelanguagemodelguidedsystemtoimplementautomaticcyber-attacks.arXiv:2403.01038. Retrieved from https://arxiv.org/abs/2403.01038",
+  "year": 2024,
+  "authors": "Jiacen Xu, Jack W. Stokes, Geoff McDonald, Xuesong Bai, David Marshall, Siyue Wang, Adith Swaminathan, and Zhou Li",
+  "first_author": "Jiacen",
+  "title": "AutoAttacker:Alargelanguagemodelguidedsystemtoimplementautomaticcyber-attacks",
+  "arxiv": "2403.01038",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 165,
+  "raw": "Rongwu Xu, Xiaojian Li, Shuo Chen, and Wei Xu. 2025. Nuclear deployed: Analyzing catastrophic risks in decision- making of autonomous LLM agents. arXiv:2502.11355. Retrieved from https://arxiv.org/abs/2502.11355",
+  "year": 2025,
+  "authors": "Rongwu Xu, Xiaojian Li, Shuo Chen, and Wei Xu",
+  "first_author": "Rongwu",
+  "title": "Nuclear deployed: Analyzing catastrophic risks in decision- making of autonomous LLM agents",
+  "arxiv": "2502.11355",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 166,
+  "raw": "Yuzhuang Xu, Shuo Wang, Peng Li, Fuwen Luo, Xiaolong Wang, Weidong Liu, and Yang Liu. 2023. Exploring large language models for communication games: An empirical study on werewolf. arXiv:2309.04658. Retrieved from https://arxiv.org/abs/2309.04658",
+  "year": 2023,
+  "authors": "Yuzhuang Xu, Shuo Wang, Peng Li, Fuwen Luo, Xiaolong Wang, Weidong Liu, and Yang Liu",
+  "first_author": "Yuzhuang",
+  "title": "Exploring large language models for communication games: An empirical study on werewolf",
+  "arxiv": "2309.04658",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 167,
+  "raw": "Jiaqi Xue, Mengxin Zheng, Ting Hua, Yilin Shen, Yepeng Liu, Ladislau Bölöni, and Qian Lou. 2023. TrojLLM: A black-box trojan prompt attack on large language models. In Proceedings of the Advances in Neural Information Processing Systems 36.",
+  "year": 2023,
+  "authors": "Jiaqi Xue, Mengxin Zheng, Ting Hua, Yilin Shen, Yepeng Liu, Ladislau Bölöni, and Qian Lou",
+  "first_author": "Jiaqi",
+  "title": "TrojLLM: A black-box trojan prompt attack on large language models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "poisoning",
+   "llm"
+  ]
+ },
+ {
+  "n": 168,
+  "raw": "Xue Yan, Yan Song, Xinyu Cui, Filippos Christianos, Haifeng Zhang, David Henry Mguni, and Jun Wang. 2023. Ask more, know better: Reinforce-learned prompt questions for decision making with large language models. arXiv:2310.18127. Retrieved from https://arxiv.org/abs/2310.18127",
+  "year": 2023,
+  "authors": "Xue Yan, Yan Song, Xinyu Cui, Filippos Christianos, Haifeng Zhang, David Henry Mguni, and Jun Wang",
+  "first_author": "Xue",
+  "title": "Ask more, know better: Reinforce-learned prompt questions for decision making with large language models",
+  "arxiv": "2310.18127",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 169,
+  "raw": "Yong Yang, Changjiang Li, Qingming Li, Oubo Ma, Haoyu Wang, Zonghui Wang, Yandong Gao, Wenzhi Chen, and Shouling Ji. 2024. PRSA: Prompt stealing attacks against real-world prompt services. arXiv:2402.19200. Retrieved from https://arxiv.org/abs/2402.19200",
+  "year": 2024,
+  "authors": "Yong Yang, Changjiang Li, Qingming Li, Oubo Ma, Haoyu Wang, Zonghui Wang, Yandong Gao, Wenzhi Chen, and Shouling Ji",
+  "first_author": "Yong",
+  "title": "PRSA: Prompt stealing attacks against real-world prompt services",
+  "arxiv": "2402.19200",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "extract"
+  ]
+ },
+ {
+  "n": 170,
+  "raw": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Tom Griffiths, Yuan Cao, and Karthik Narasimhan. 2023. Tree of thoughts: Deliberate problem solving with large language models. Advances in Neural Information Processing Systems 36 (2023), 11809–11822.",
+  "year": 2023,
+  "authors": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Tom Griffiths, Yuan Cao, and Karthik Narasimhan",
+  "first_author": "Shunyu",
+  "title": "Tree of thoughts: Deliberate problem solving with large language models",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 171,
+  "raw": "Yifan Yao, Jinhao Duan, Kaidi Xu, Yuanfang Cai, Zhibo Sun, and Yue Zhang. 2024. A survey on large language model (llm) security and privacy: The good, the bad, and the ugly. High-Confidence Computing 4, 2 (2024), 100211.",
+  "year": 2024,
+  "authors": "Yifan Yao, Jinhao Duan, Kaidi Xu, Yuanfang Cai, Zhibo Sun, and Yue Zhang",
+  "first_author": "Yifan",
+  "title": "A survey on large language model (llm) security and privacy: The good, the bad, and the ugly",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "privacy",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 172,
+  "raw": "Samuel Yeom, Irene Giacomelli, Matt Fredrikson, and Somesh Jha. 2018. Privacy risk in machine learning: Analyzing the connection to overfitting. In Proceedings of the 2018 IEEE 31st Computer Security Foundations Symposium. IEEE, 268–282.",
+  "year": 2018,
+  "authors": "Samuel Yeom, Irene Giacomelli, Matt Fredrikson, and Somesh Jha",
+  "first_author": "Samuel",
+  "title": "Privacy risk in machine learning: Analyzing the connection to overfitting",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "privacy"
+  ]
+ },
+ {
+  "n": 173,
+  "raw": "Sheng Yin, Xianghe Pang, Yuanzhuo Ding, Menglan Chen, Yutong Bi, Yichen Xiong, Wenhao Huang, Zhen Xiang, Jing Shao, and Siheng Chen. 2024. SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents. arXiv:2412.13178. Retrieved from https://arxiv.org/abs/2412.13178",
+  "year": 2024,
+  "authors": "Sheng Yin, Xianghe Pang, Yuanzhuo Ding, Menglan Chen, Yutong Bi, Yichen Xiong, Wenhao Huang, Zhen Xiang, Jing Shao, and Siheng Chen",
+  "first_author": "Sheng",
+  "title": "SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents",
+  "arxiv": "2412.13178",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "embodied",
+   "eval",
+   "llm"
+  ]
+ },
+ {
+  "n": 174,
+  "raw": "Shenglai Zeng, Jiankun Zhang, Pengfei He, Yue Xing, Yiding Liu, Han Xu, Jie Ren, Shuaiqiang Wang, Dawei Yin, Yi Chang, et al. 2024. The good and the bad: Exploring privacy issues in retrieval-augmented generation (rag). arXiv:2402.16893. Retrieved from https://arxiv.org/abs/2402.16893",
+  "year": 2024,
+  "authors": "Shenglai Zeng, Jiankun Zhang, Pengfei He, Yue Xing, Yiding Liu, Han Xu, Jie Ren, Shuaiqiang Wang, Dawei Yin, Yi Chang, et al",
+  "first_author": "Shenglai",
+  "title": "The good and the bad: Exploring privacy issues in retrieval-augmented generation (rag)",
+  "arxiv": "2402.16893",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "privacy",
+   "agent"
+  ]
+ },
+ {
+  "n": 175,
+  "raw": "Yi Zeng, Kevin Klyman, Andy Zhou, Yu Yang, Minzhou Pan, Ruoxi Jia, Dawn Song, Percy Liang, and Bo Li. 2024. AI Risk categorization decoded (AIR 2024): From government regulations to corporate policies. arXiv:2406.17864. Retrieved from https://arxiv.org/abs/2406.17864",
+  "year": 2024,
+  "authors": "Yi Zeng, Kevin Klyman, Andy Zhou, Yu Yang, Minzhou Pan, Ruoxi Jia, Dawn Song, Percy Liang, and Bo Li",
+  "first_author": "Yi",
+  "title": "AI Risk categorization decoded (AIR 2024): From government regulations to corporate policies",
+  "arxiv": "2406.17864",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 176,
+  "raw": "Yi Zeng, Hongpeng Lin, Jingwen Zhang, Diyi Yang, Ruoxi Jia, and Weiyan Shi. 2024. How johnny can persuade llms to jailbreak them: Rethinking persuasion to challenge ai safety by humanizing llms. In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 14322–14350.",
+  "year": 2024,
+  "authors": "Yi Zeng, Hongpeng Lin, Jingwen Zhang, Diyi Yang, Ruoxi Jia, and Weiyan Shi",
+  "first_author": "Yi",
+  "title": "How johnny can persuade llms to jailbreak them: Rethinking persuasion to challenge ai safety by humanizing llms",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "jailbreak",
+   "llm"
+  ]
+ },
+ {
+  "n": 177,
+  "raw": "Qiusi Zhan, Zhixiang Liang, Zifan Ying, and Daniel Kang. 2024. InjecAgent: Benchmarking indirect prompt injections in tool-integrated large language model agents. In Findings of the Association for Computational Linguistics: ACL 2024. Association for Computational Linguistics, Bangkok, Thailand, 10471–10506. DOI:https://doi.org/10.18653/v1/2024. findings-acl.624",
+  "year": 2024,
+  "authors": "Qiusi Zhan, Zhixiang Liang, Zifan Ying, and Daniel Kang",
+  "first_author": "Qiusi",
+  "title": "InjecAgent: Benchmarking indirect prompt injections in tool-integrated large language model agents",
+  "arxiv": null,
+  "doi": "10.18653/v1/2024",
+  "venue": "دیگر",
+  "cats": [
+   "injection",
+   "agent",
+   "eval",
+   "llm"
+  ]
+ },
+ {
+  "n": 178,
+  "raw": "Angela Huyue Zhang. 2025. The promise and perils of China’s regulation of artificial intelligence. Columbia Journal of Transnational Law 63, 1 (2025), 1–56. Retrieved from https://www.jtl.columbia.edu/s/01_CTL_63_1_Zhang-1.pdf",
+  "year": 2025,
+  "authors": "Angela Huyue Zhang",
+  "first_author": "Angela",
+  "title": "The promise and perils of China’s regulation of artificial intelligence. Columbia Journal of Transnational Law 63, 1 (2025), 1–56",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "regulation"
+  ]
+ },
+ {
+  "n": 179,
+  "raw": "Collin Zhang, John X. Morris, and Vitaly Shmatikov. 2024. Extracting prompts by inverting LLM outputs. arXiv:2405.15012. Retrieved from https://arxiv.org/abs/2405.15012",
+  "year": 2024,
+  "authors": "Collin Zhang, John X. Morris, and Vitaly Shmatikov",
+  "first_author": "Collin",
+  "title": "Extracting prompts by inverting LLM outputs",
+  "arxiv": "2405.15012",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "llm"
+  ]
+ },
+ {
+  "n": 180,
+  "raw": "Hongxin Zhang, Weihua Du, Jiaming Shan, Qinhong Zhou, Yilun Du, Joshua B. Tenenbaum, Tianmin Shu, and Chuang Gan. 2023. Building cooperative embodied agents modularly with large language models. arXiv:2307.02485. Retrieved from https://arxiv.org/abs/2307.02485",
+  "year": 2023,
+  "authors": "Hongxin Zhang, Weihua Du, Jiaming Shan, Qinhong Zhou, Yilun Du, Joshua B. Tenenbaum, Tianmin Shu, and Chuang Gan",
+  "first_author": "Hongxin",
+  "title": "Building cooperative embodied agents modularly with large language models",
+  "arxiv": "2307.02485",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "embodied",
+   "llm"
+  ]
+ },
+ {
+  "n": 181,
+  "raw": "Hanrong Zhang, Jingyuan Huang, Kai Mei, Yifei Yao, Zhenting Wang, Chenlu Zhan, Hongwei Wang, and Yongfeng Zhang. 2025. Agent security bench (ASB): Formalizing and benchmarking attacks and defenses in LLM-based agents. In Proceedings of the 13th International Conference on Learning Representations. Retrieved from https://openreview. net/forum?id=V4y0CpX4hK",
+  "year": 2025,
+  "authors": "Hanrong Zhang, Jingyuan Huang, Kai Mei, Yifei Yao, Zhenting Wang, Chenlu Zhan, Hongwei Wang, and Yongfeng Zhang",
+  "first_author": "Hanrong",
+  "title": "Agent security bench (ASB): Formalizing and benchmarking attacks and defenses in LLM-based agents",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "agent",
+   "eval",
+   "defense",
+   "llm"
+  ]
+ },
+ {
+  "n": 182,
+  "raw": "Hangtao Zhang, Chenyu Zhu, Xianlong Wang, Ziqi Zhou, Changgan Yin, Minghui Li, Lulu Xue, Yichen Wang, Sheng- shan Hu, Aishan Liu, et al.2024. BadRobot: Jailbreaking embodied LLM agents in the physical world. arXiv:2407.20242. Retrieved from https://arxiv.org/abs/2407.20242",
+  "year": 2024,
+  "authors": "Hangtao Zhang, Chenyu Zhu, Xianlong Wang, Ziqi Zhou, Changgan Yin, Minghui Li, Lulu Xue, Yichen Wang, Sheng- shan Hu, Aishan Liu, et al",
+  "first_author": "Hangtao",
+  "title": "BadRobot: Jailbreaking embodied LLM agents in the physical world",
+  "arxiv": "2407.20242",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "jailbreak",
+   "agent",
+   "embodied",
+   "llm"
+  ]
+ },
+ {
+  "n": 183,
+  "raw": "Muru Zhang, Ofir Press, William Merrill, Alisa Liu, and Noah A. Smith. 2023. How language model hallucinations can snowball. arXiv:2305.13534. Retrieved from https://arxiv.org/abs/2305.13534",
+  "year": 2023,
+  "authors": "Muru Zhang, Ofir Press, William Merrill, Alisa Liu, and Noah A. Smith",
+  "first_author": "Muru",
+  "title": "How language model hallucinations can snowball",
+  "arxiv": "2305.13534",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "hallucination"
+  ]
+ },
+ {
+  "n": 184,
+  "raw": "Xinyu Zhang, Huiyu Xu, Zhongjie Ba, Zhibo Wang, Yuan Hong, Jian Liu, Zhan Qin, and Kui Ren. 2024. PrivacyAsst: Safeguarding user privacy in tool-using large language model agents. IEEE Transactions on Dependable and Secure Computing 21, 6 (2024), 5242–5258.",
+  "year": 2024,
+  "authors": "Xinyu Zhang, Huiyu Xu, Zhongjie Ba, Zhibo Wang, Yuan Hong, Jian Liu, Zhan Qin, and Kui Ren",
+  "first_author": "Xinyu",
+  "title": "PrivacyAsst: Safeguarding user privacy in tool-using large language model agents",
+  "arxiv": null,
+  "doi": null,
+  "venue": "IEEE Trans.",
+  "cats": [
+   "privacy",
+   "agent",
+   "defense",
+   "llm"
+  ]
+ },
+ {
+  "n": 185,
+  "raw": "Yiming Zhang, Nicholas Carlini, and Daphne Ippolito. 2023. Effective prompt extraction from language models. arXiv:2307.06865. Retrieved from https://arxiv.org/abs/2307.06865",
+  "year": 2023,
+  "authors": "Yiming Zhang, Nicholas Carlini, and Daphne Ippolito",
+  "first_author": "Yiming",
+  "title": "Effective prompt extraction from language models",
+  "arxiv": "2307.06865",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 186,
+  "raw": "Yue Zhang, Yafu Li, Leyang Cui, Deng Cai, Lemao Liu, Tingchen Fu, Xinting Huang, Enbo Zhao, Yu Zhang, Yulong Chen, et al. 2023. Siren’s song in the AI ocean: A survey on hallucination in large language models. arXiv:2309.01219. Retrieved from https://arxiv.org/abs/2309.01219",
+  "year": 2023,
+  "authors": "Yue Zhang, Yafu Li, Leyang Cui, Deng Cai, Lemao Liu, Tingchen Fu, Xinting Huang, Enbo Zhao, Yu Zhang, Yulong Chen, et al",
+  "first_author": "Yue",
+  "title": "Siren’s song in the AI ocean: A survey on hallucination in large language models",
+  "arxiv": "2309.01219",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "hallucination",
+   "survey",
+   "llm"
+  ]
+ },
+ {
+  "n": 187,
+  "raw": "Zhexin Zhang, Shiyao Cui, Yida Lu, Jingzhuo Zhou, Junxiao Yang, Hongning Wang, and Minlie Huang. 2024. Agent- SafetyBench: Evaluating the safety of LLM agents. arXiv:2412.14470. Retrieved from https://arxiv.org/abs/2412.14470",
+  "year": 2024,
+  "authors": "Zhexin Zhang, Shiyao Cui, Yida Lu, Jingzhuo Zhou, Junxiao Yang, Hongning Wang, and Minlie Huang",
+  "first_author": "Zhexin",
+  "title": "Agent- SafetyBench: Evaluating the safety of LLM agents",
+  "arxiv": "2412.14470",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 188,
+  "raw": "Haochen Zhao, Xiangru Tang, Ziran Yang, Xiao Han, Xuanzhi Feng, Yueqing Fan, Senhao Cheng, Di Jin, Yilun Zhao, Arman Cohan, et al. 2024. ChemSafetyBench: Benchmarking LLM safety on chemistry domain. arXiv:2411.16736. Retrieved from https://arxiv.org/abs/2411.16736",
+  "year": 2024,
+  "authors": "Haochen Zhao, Xiangru Tang, Ziran Yang, Xiao Han, Xuanzhi Feng, Yueqing Fan, Senhao Cheng, Di Jin, Yilun Zhao, Arman Cohan, et al",
+  "first_author": "Haochen",
+  "title": "ChemSafetyBench: Benchmarking LLM safety on chemistry domain",
+  "arxiv": "2411.16736",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "eval",
+   "llm"
+  ]
+ },
+ {
+  "n": 189,
+  "raw": "Qinlin Zhao, Jindong Wang, Yixuan Zhang, Yiqiao Jin, Kaijie Zhu, Hao Chen, and Xing Xie. 2023. CompeteAI: Understanding the competition dynamics in large language model-based agents. arXiv:2310.17512. Retrieved from https://arxiv.org/abs/2310.17512",
+  "year": 2023,
+  "authors": "Qinlin Zhao, Jindong Wang, Yixuan Zhang, Yiqiao Jin, Kaijie Zhu, Hao Chen, and Xing Xie",
+  "first_author": "Qinlin",
+  "title": "CompeteAI: Understanding the competition dynamics in large language model-based agents",
+  "arxiv": "2310.17512",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "agent",
+   "llm"
+  ]
+ },
+ {
+  "n": 190,
+  "raw": "Jason Zhou, Kwan Yee Ng, and Brian Tse. 2024. The State of AI Safety in China: Spring 2024 Report. Retrieved August 9, 2026 from https://concordia-ai.com/wp-content/uploads/2024/05/State-of-AI-Safety-in-China-Spring-2024-Report- public.pdf",
+  "year": 2024,
+  "authors": "Jason Zhou, Kwan Yee Ng, and Brian Tse",
+  "first_author": "Jason",
+  "title": "The State of AI Safety in China: Spring 2024 Report",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "general"
+  ]
+ },
+ {
+  "n": 191,
+  "raw": "Xueyang Zhou, Guiyao Tie, Guowen Zhang, Hechang Wang, Pan Zhou, and Lichao Sun. 2025. BadVLA: Towards backdoor attacks on vision-language-action models via objective-decoupled optimization. arXiv:2505.16640. Retrieved from https://arxiv.org/abs/2505.16640",
+  "year": 2025,
+  "authors": "Xueyang Zhou, Guiyao Tie, Guowen Zhang, Hechang Wang, Pan Zhou, and Lichao Sun",
+  "first_author": "Xueyang",
+  "title": "BadVLA: Towards backdoor attacks on vision-language-action models via objective-decoupled optimization",
+  "arxiv": "2505.16640",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "embodied"
+  ]
+ },
+ {
+  "n": 192,
+  "raw": "Zirun Zhou, Zhengyang Xiao, Haochuan Xu, Jing Sun, Di Wang, and Jingfeng Zhang. 2025. Goal-oriented backdoor attack against vision-language-action models via physical objects. arXiv:2510.09269. Retrieved from https://arxiv.org/ abs/2510.09269",
+  "year": 2025,
+  "authors": "Zirun Zhou, Zhengyang Xiao, Haochuan Xu, Jing Sun, Di Wang, and Jingfeng Zhang",
+  "first_author": "Zirun",
+  "title": "Goal-oriented backdoor attack against vision-language-action models via physical objects",
+  "arxiv": "2510.09269",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "embodied"
+  ]
+ },
+ {
+  "n": 193,
+  "raw": "Zhixiong Zhuang, Maria-Irina Nicolae, and Mario Fritz. 2024. Stealthy imitation: Reward-guided environment-free policy stealing. In Proceedings of the International Conference on Machine Learning.",
+  "year": 2024,
+  "authors": "Zhixiong Zhuang, Maria-Irina Nicolae, and Mario Fritz",
+  "first_author": "Zhixiong",
+  "title": "Stealthy imitation: Reward-guided environment-free policy stealing",
+  "arxiv": null,
+  "doi": null,
+  "venue": "دیگر",
+  "cats": [
+   "extract",
+   "regulation"
+  ]
+ },
+ {
+  "n": 194,
+  "raw": "Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, and Matt Fredrikson. 2023. Universal and transferable adversarial attacks on aligned language models. arXiv:2307.15043. Retrieved from https://arxiv.org/abs/ 2307.15043",
+  "year": 2023,
+  "authors": "Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J. Zico Kolter, and Matt Fredrikson",
+  "first_author": "Andy",
+  "title": "Universal and transferable adversarial attacks on aligned language models",
+  "arxiv": "2307.15043",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "jailbreak",
+   "adv"
+  ]
+ },
+ {
+  "n": 195,
+  "raw": "Wei Zou, Runpeng Geng, Binghui Wang, and Jinyuan Jia. 2024. PoisonedRAG: Knowledge corruption attacks to retrieval-augmented generation of large language models. arXiv:2402.07867. Retrieved from https://arxiv.org/abs/ 2402.07867",
+  "year": 2024,
+  "authors": "Wei Zou, Runpeng Geng, Binghui Wang, and Jinyuan Jia",
+  "first_author": "Wei",
+  "title": "PoisonedRAG: Knowledge corruption attacks to retrieval-augmented generation of large language models",
+  "arxiv": "2402.07867",
+  "doi": null,
+  "venue": "arXiv",
+  "cats": [
+   "poisoning",
+   "agent",
+   "llm"
+  ]
+ }
+]
