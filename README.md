@@ -17,7 +17,7 @@
 
 ## 🔗 مشاهده زنده
 
-**[👉 اینجا را باز کنید](https://USER_PLACEHOLDER.github.io/ai-security-knowledge-graph/)**
+**[👉 اینجا را باز کنید](https://alinazarizadeh.github.io/ai-security-knowledge-graph/)**
 
 ## ✨ قابلیت‌ها
 
